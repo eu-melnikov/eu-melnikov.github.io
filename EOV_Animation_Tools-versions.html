@@ -452,10 +452,10 @@
   <!-- ── Hero ── -->
   <div class="hero">
     <div class="hero-meta">
-      <b>v3.0.1</b><em>·</em>Windows / Maya 2019+<em>·</em><i><span data-en="Free" data-ru="Бесплатно">Free</span></i><em>·</em>22.9 Mb
+      <b>v3.5.0</b><em>·</em>Windows / Maya 2019+<em>·</em><i><span data-en="Free" data-ru="Бесплатно">Free</span></i><em>·</em>24.3 Mb
     </div>
 
-    <h1><strong>eov animation tools <span class="h1-ver">v3.0.1</span></strong></h1>
+    <h1><strong>eov animation tools <span class="h1-ver">v3.5.0</span></strong></h1>
 
     
     <p class="tagline"><span data-en="an animator's panel for Maya: key sliders, Shift Keys, motion trail, scene retime" data-ru="панель аниматора для Maya: слайдеры ключей, Shift Keys, траектория, ретайм сцены">an animator's panel for Maya: key sliders, Shift Keys, motion trail, scene retime</span></p>
@@ -475,7 +475,7 @@
       </a>
       
       
-      <span class="actions-note"><span data-en="updated" data-ru="обновлено">updated</span> 2026-11-28</span>
+      <span class="actions-note"><span data-en="updated" data-ru="обновлено">updated</span> 2026-11-30</span>
       
     </div>
   </div>
@@ -505,7 +505,7 @@
   <div class="section">
     <h2><span data-en="// About" data-ru="// Описание">// About</span></h2>
     <div class="prose clampable" data-en="&lt;p&gt;eov animation tools is a free panel for animators in Maya: one slim strip above the time slider holding the things you would otherwise open the Graph Editor, the Outliner and the File menu for, many times a day. Select keys, drag a slider - the curve changes; let go - the handle springs back to the centre and the keys keep their new shape.&lt;/p&gt;
-&lt;p&gt;It is the successor of EU Anim Curve Tools, rewritten from scratch: one open code base for Maya 2019-2026, no per-version compiling. The panel is meant as a home for an animator's tools, and this is its first release - more tools will move in.&lt;/p&gt;
+&lt;p&gt;It is the successor of EU Anim Curve Tools, rewritten from scratch: one open code base for Maya 2019-2026, no per-version compiling. The panel is meant as a home for an animator's tools. In 3.5.0 five new ones moved in - Tangent Mode, Curve Tools, Pose Transfer, Key Painter and Timeline Bookmark - and F1 opens a quick help right inside Maya.&lt;/p&gt;
 &lt;h3&gt;Shift Keys - keys in time&lt;/h3&gt;
 &lt;p&gt;The row of buttons right after Set moves things in time by a set number of frames: the selected keys, the motion without keys, whole curves or the whole scene. Next to them - insert or remove empty frames between keys, on the selection or in the whole scene. One click is one undo step, no dragging and no Graph Editor.&lt;/p&gt;
 &lt;h3&gt;The blue slider - the shape of the curve&lt;/h3&gt;
@@ -520,13 +520,25 @@
 &lt;p&gt;The next numbered version of the scene, a safety copy into a separate folder, a playblast next to the scene, camera tumble around whatever is under the cursor, the scene's folder in Explorer, its path to the clipboard, and the world up axis switched between Y and Z. Each one is a single click.&lt;/p&gt;
 &lt;h3&gt;Speed Retime - retime the whole scene&lt;/h3&gt;
 &lt;p&gt;One speed curve for the whole scene: slow motion on the hit, faster after it - and every character, prop and camera stays in sync. The viewport plays the new timing at once, and &lt;strong&gt;Bake Retime&lt;/strong&gt; moves the keys where the preview showed them - in place or onto an animation layer. It comes with the lesson &quot;Slowing down the avenue stunt&quot;: before and after videos and the city scene, about a thousand animated objects.&lt;/p&gt;
+&lt;h3&gt;Tangent Mode - tangents for new keys&lt;/h3&gt;
+&lt;p&gt;A row of buttons: Plateau, Linear, Stepped and the rest. Press one, and every new key - from S, Auto Key, the Channel Box, the tweener or a script - gets that type, and so do the curve segments next to it. Press it again and Maya goes back to the type from Preferences. Block in Stepped, do mechanics in Linear, without trips to the settings.&lt;/p&gt;
+&lt;h3&gt;Curve Tools - curve clean-up&lt;/h3&gt;
+&lt;p&gt;One button, and behind it 17 commands an animator does by hand over and over: &lt;strong&gt;Euler Filter&lt;/strong&gt;, crop the animation to a range, remove redundant keys with a tolerance, reverse a curve, copy and paste keys into the same channels, select by animation. All in one list with no submenus, and a right click repeats the last one. Each command is one undo step.&lt;/p&gt;
+&lt;h3&gt;Pose Transfer - poses and animation&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Copy Pose&lt;/strong&gt; and &lt;strong&gt;Paste Pose&lt;/strong&gt; take a pose to another frame, another scene or another character with the same joint names; &lt;strong&gt;Copy Animation&lt;/strong&gt; and &lt;strong&gt;Paste Animation&lt;/strong&gt; do the same for a piece of motion. Paste in local or world space, one undo, no confirmations. The tooltip on the button tells you what is in the buffer and where it came from.&lt;/p&gt;
+&lt;h3&gt;Key Painter - coloured keys&lt;/h3&gt;
+&lt;p&gt;Select keys, press a drop, and their ticks on the time slider turn orange, yellow, green. Key poses in one colour, breakdowns in another, the part to redo in a third. A double click on a colour selects the whole run - no marquee, no hunting in the Graph Editor. The animation does not change one bit, and the colour lives in the scene and travels with the file.&lt;/p&gt;
+&lt;h3&gt;Timeline Bookmark - bookmarks on the time slider&lt;/h3&gt;
+&lt;p&gt;Mark a frame or a range - &quot;Hit&quot;, &quot;Walk cycle&quot;, &quot;Transition&quot; - give it a label and a colour, and the bookmark shows up as a coloured bar along the bottom of the time slider. One press jumps to it and makes it the playback range; one button brings the old range back. A window lists every bookmark; they are stored in the scene.&lt;/p&gt;
+&lt;h3&gt;Quick help - F1&lt;/h3&gt;
+&lt;p&gt;F1 on the panel opens a cheat sheet right inside Maya: the block on the left, the command in the middle, a couple of lines and a before / after picture on the right. When you just need to recall what a button does, it is quicker than the full manual - and its link jumps straight to the right place there.&lt;/p&gt;
 &lt;h3&gt;Hotkeys and settings&lt;/h3&gt;
-&lt;p&gt;Every action can have a key of its own. The field tells you what Maya already does on that key and offers free ones in one click. Export the layout to a file and take it to another computer. A module you don't need is switched off as a whole: it leaves the panel, its keys go quiet, its code is not loaded.&lt;/p&gt;
+&lt;p&gt;Every action can have a key of its own. The field tells you what Maya already does on that key and offers free ones in one click. Export the layout to a file and take it to another computer. A module you don't need is switched off as a whole: it leaves the panel, its keys go quiet, its code is not loaded. The panel's buttons align left, centre or right, and in a narrow Maya window they wrap to a second row.&lt;/p&gt;
 &lt;h3&gt;What the panel does not do&lt;/h3&gt;
-&lt;p&gt;It does not replace the Graph Editor: fine tangent work is still easier there. The interface is in English only. It runs in Maya 2019-2026 on Windows; Linux and macOS have not been tried. The only thing that goes online is Check for Updates - and all it does is open the program's page in your browser.&lt;/p&gt;
+&lt;p&gt;It does not replace the Graph Editor: fine tangent work is still easier there. The interface is in English only. It runs in Maya 2019-2026 on Windows; the author has not tested it on Linux or macOS. The only thing that goes online is Check for Updates - and all it does is open the program's page in your browser.&lt;/p&gt;
 &lt;h3&gt;At a glance&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Autodesk Maya 2019-2026, Windows&lt;/li&gt;&lt;li&gt;free, MIT license, open source&lt;/li&gt;&lt;li&gt;install: drag one file into the Maya window, for every Maya version at once&lt;/li&gt;&lt;li&gt;23 MB archive, with the Speed Retime lesson and its scene&lt;/li&gt;&lt;li&gt;English interface, manual and lesson in English and Russian&lt;/li&gt;&lt;/ul&gt;" data-ru="&lt;p&gt;eov animation tools - бесплатная панель для аниматора в Maya: одна узкая полоса над таймлайном, в которой собрано то, ради чего обычно открывают Graph Editor, Outliner и меню File по многу раз за день. Выделили ключи, потянули слайдер - кривая поменялась, отпустили - ручка вернулась в центр, ключи остались новыми.&lt;/p&gt;
-&lt;p&gt;Это наследник EU Anim Curve Tools, переписанный заново: один открытый код для Maya 2019-2026, без компиляции под каждую версию. Панель задумана как дом для инструментов аниматора, и это первый выпуск - дальше она будет прирастать.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Autodesk Maya 2019-2026, Windows&lt;/li&gt;&lt;li&gt;free, MIT license, open source&lt;/li&gt;&lt;li&gt;install: drag one file into the Maya window, for every Maya version at once&lt;/li&gt;&lt;li&gt;24 MB archive, with the Speed Retime lesson and its scene&lt;/li&gt;&lt;li&gt;English interface; quick help (F1), full manual and lesson in English and Russian&lt;/li&gt;&lt;/ul&gt;" data-ru="&lt;p&gt;eov animation tools - бесплатная панель для аниматора в Maya: одна узкая полоса над таймлайном, в которой собрано то, ради чего обычно открывают Graph Editor, Outliner и меню File по многу раз за день. Выделили ключи, потянули слайдер - кривая поменялась, отпустили - ручка вернулась в центр, ключи остались новыми.&lt;/p&gt;
+&lt;p&gt;Это наследник EU Anim Curve Tools, переписанный заново: один открытый код для Maya 2019-2026, без компиляции под каждую версию. Панель задумана как дом для инструментов аниматора. В 3.5.0 в неё переехали пять новых: Tangent Mode, Curve Tools, Pose Transfer, Key Painter и Timeline Bookmark, а по F1 открывается краткая справка прямо в Maya.&lt;/p&gt;
 &lt;h3&gt;Shift Keys - ключи во времени&lt;/h3&gt;
 &lt;p&gt;Ряд кнопок сразу после Set двигает по времени на заданное число кадров: выделенные ключи, движение без ключей, кривые целиком или всю сцену. Тут же - вставить или убрать пустые кадры между ключами, у выделенного или во всей сцене. Одно нажатие - один шаг отмены, без протяжек и без Graph Editor.&lt;/p&gt;
 &lt;h3&gt;Синий слайдер - форма кривой&lt;/h3&gt;
@@ -541,14 +553,26 @@
 &lt;p&gt;Следующая версия сцены с номером, страховочная копия в отдельную папку, плейбласт рядом со сценой, вращение камеры вокруг того, что под курсором, папка сцены в Проводнике, путь к сцене в буфер обмена и переключатель оси мира Y / Z. Каждое - одним нажатием.&lt;/p&gt;
 &lt;h3&gt;Speed Retime - ретайм всей сцены&lt;/h3&gt;
 &lt;p&gt;Одна кривая скорости на всю сцену: слоу-мо на ударе, быстрее после - и все персонажи, предметы и камеры остаются в синхроне. Вьюпорт сразу играет в новом тайминге, а &lt;strong&gt;Bake Retime&lt;/strong&gt; переносит ключи туда, где их показывал предпросмотр, - на месте или на слой анимации. В комплекте урок «Замедляем трюк на проспекте» с роликами до и после и сценой города: около тысячи анимированных объектов.&lt;/p&gt;
+&lt;h3&gt;Tangent Mode - касательные для новых ключей&lt;/h3&gt;
+&lt;p&gt;Ряд кнопок Plateau, Linear, Stepped и остальных. Нажали кнопку - и каждый новый ключ, откуда бы он ни взялся (S, Auto Key, канал-бокс, твинер, скрипт), получает этот тип, а соседние отрезки кривой - тоже. Нажали ещё раз - Maya возвращается к типу из Preferences. Блокинг в Stepped, механика в Linear - без походов в настройки.&lt;/p&gt;
+&lt;h3&gt;Curve Tools - чистка кривых&lt;/h3&gt;
+&lt;p&gt;Одна кнопка, а за ней 17 команд, которые аниматор делает руками по многу раз: &lt;strong&gt;Euler Filter&lt;/strong&gt;, обрезка анимации по участку, удаление лишних ключей с допуском, разворот кривой, копирование и вставка ключей в те же каналы, выделение по анимации. Все видны одним списком без подменю, правый клик повторяет последнюю. Каждая команда - один шаг отмены.&lt;/p&gt;
+&lt;h3&gt;Pose Transfer - позы и анимация&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Copy Pose&lt;/strong&gt; и &lt;strong&gt;Paste Pose&lt;/strong&gt; переносят позу в другой кадр, другую сцену или на другого персонажа с такими же именами костей; &lt;strong&gt;Copy Animation&lt;/strong&gt; и &lt;strong&gt;Paste Animation&lt;/strong&gt; - то же для куска движения. Вставка в локальном пространстве или в мире, одним Undo, без подтверждений. Подсказка над кнопкой говорит, что лежит в буфере и откуда.&lt;/p&gt;
+&lt;h3&gt;Key Painter - цветные ключи&lt;/h3&gt;
+&lt;p&gt;Выделили ключи, нажали каплю - их тики на таймлайне стали оранжевыми, жёлтыми, зелёными. Ключевые позы одним цветом, брейкдауны другим, кусок на переделку третьим. Двойной клик по цвету выделяет весь участок, без рамки и поиска глазами в Graph Editor. Анимация не меняется ни на волос, а цвет живёт в сцене и уходит вместе с файлом.&lt;/p&gt;
+&lt;h3&gt;Timeline Bookmark - закладки на таймлайне&lt;/h3&gt;
+&lt;p&gt;Отметьте кадр или кусок - «Удар», «Цикл ходьбы», «Переход» - дайте подпись и цвет, и закладка встанет цветной полосой у нижнего края таймлайна. Переход к ней одним нажатием делает её диапазоном проигрывания, прежний диапазон возвращается одной кнопкой. Окно со списком всех закладок, хранение в сцене.&lt;/p&gt;
+&lt;h3&gt;Краткая справка - F1&lt;/h3&gt;
+&lt;p&gt;F1 на панели открывает шпаргалку прямо в Maya: слева блок, в середине команда, справа пара строк о ней и картинка до / после. Когда надо вспомнить, что делает кнопка, это быстрее полной справки; ссылка «Подробнее» ведёт прямо на её место в полной справке.&lt;/p&gt;
 &lt;h3&gt;Горячие клавиши и настройки&lt;/h3&gt;
-&lt;p&gt;У каждого действия может быть своя клавиша. Поле подсказывает, что Maya уже делает на этом сочетании, и одним кликом предлагает свободные. Раскладку можно выгрузить в файл и забрать на другой компьютер. Ненужный модуль выключается целиком: пропадает с панели, его клавиши молчат, его код не грузится.&lt;/p&gt;
+&lt;p&gt;У каждого действия может быть своя клавиша. Поле подсказывает, что Maya уже делает на этом сочетании, и одним кликом предлагает свободные. Раскладку можно выгрузить в файл и забрать на другой компьютер. Ненужный модуль выключается целиком: пропадает с панели, его клавиши молчат, его код не грузится. Кнопки панели выравниваются влево, по центру или вправо, а в узком окне Maya переносятся на вторую строку.&lt;/p&gt;
 &lt;h3&gt;Чего панель не делает&lt;/h3&gt;
-&lt;p&gt;Не заменяет Graph Editor целиком: тонкую правку касательных по-прежнему удобнее делать там. Интерфейс только на английском. Работает в Maya 2019-2026 на Windows; на Linux и macOS не проверялась. В интернет ходит только пункт Check for Updates - и то просто открывает страницу программы в браузере.&lt;/p&gt;
+&lt;p&gt;Не заменяет Graph Editor целиком: тонкую правку касательных по-прежнему удобнее делать там. Интерфейс только на английском. Работает в Maya 2019-2026 на Windows; на Linux и macOS автор её не проверял. В интернет ходит только пункт Check for Updates - и то просто открывает страницу программы в браузере.&lt;/p&gt;
 &lt;h3&gt;Коротко&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Autodesk Maya 2019-2026, Windows&lt;/li&gt;&lt;li&gt;бесплатно, лицензия MIT, открытый код&lt;/li&gt;&lt;li&gt;установка: перетащить один файл в окно Maya, сразу для всех версий&lt;/li&gt;&lt;li&gt;архив 23 МБ вместе с уроком Speed Retime и его сценой&lt;/li&gt;&lt;li&gt;интерфейс на английском, справка и урок на русском и английском&lt;/li&gt;&lt;/ul&gt;">
+&lt;ul&gt;&lt;li&gt;Autodesk Maya 2019-2026, Windows&lt;/li&gt;&lt;li&gt;бесплатно, лицензия MIT, открытый код&lt;/li&gt;&lt;li&gt;установка: перетащить один файл в окно Maya, сразу для всех версий&lt;/li&gt;&lt;li&gt;архив 24 МБ вместе с уроком Speed Retime и его сценой&lt;/li&gt;&lt;li&gt;интерфейс на английском; краткая справка (F1), полная справка и урок на русском и английском&lt;/li&gt;&lt;/ul&gt;">
       <p>eov animation tools is a free panel for animators in Maya: one slim strip above the time slider holding the things you would otherwise open the Graph Editor, the Outliner and the File menu for, many times a day. Select keys, drag a slider - the curve changes; let go - the handle springs back to the centre and the keys keep their new shape.</p>
-<p>It is the successor of EU Anim Curve Tools, rewritten from scratch: one open code base for Maya 2019-2026, no per-version compiling. The panel is meant as a home for an animator's tools, and this is its first release - more tools will move in.</p>
+<p>It is the successor of EU Anim Curve Tools, rewritten from scratch: one open code base for Maya 2019-2026, no per-version compiling. The panel is meant as a home for an animator's tools. In 3.5.0 five new ones moved in - Tangent Mode, Curve Tools, Pose Transfer, Key Painter and Timeline Bookmark - and F1 opens a quick help right inside Maya.</p>
 <h3>Shift Keys - keys in time</h3>
 <p>The row of buttons right after Set moves things in time by a set number of frames: the selected keys, the motion without keys, whole curves or the whole scene. Next to them - insert or remove empty frames between keys, on the selection or in the whole scene. One click is one undo step, no dragging and no Graph Editor.</p>
 <h3>The blue slider - the shape of the curve</h3>
@@ -563,12 +587,24 @@
 <p>The next numbered version of the scene, a safety copy into a separate folder, a playblast next to the scene, camera tumble around whatever is under the cursor, the scene's folder in Explorer, its path to the clipboard, and the world up axis switched between Y and Z. Each one is a single click.</p>
 <h3>Speed Retime - retime the whole scene</h3>
 <p>One speed curve for the whole scene: slow motion on the hit, faster after it - and every character, prop and camera stays in sync. The viewport plays the new timing at once, and <strong>Bake Retime</strong> moves the keys where the preview showed them - in place or onto an animation layer. It comes with the lesson "Slowing down the avenue stunt": before and after videos and the city scene, about a thousand animated objects.</p>
+<h3>Tangent Mode - tangents for new keys</h3>
+<p>A row of buttons: Plateau, Linear, Stepped and the rest. Press one, and every new key - from S, Auto Key, the Channel Box, the tweener or a script - gets that type, and so do the curve segments next to it. Press it again and Maya goes back to the type from Preferences. Block in Stepped, do mechanics in Linear, without trips to the settings.</p>
+<h3>Curve Tools - curve clean-up</h3>
+<p>One button, and behind it 17 commands an animator does by hand over and over: <strong>Euler Filter</strong>, crop the animation to a range, remove redundant keys with a tolerance, reverse a curve, copy and paste keys into the same channels, select by animation. All in one list with no submenus, and a right click repeats the last one. Each command is one undo step.</p>
+<h3>Pose Transfer - poses and animation</h3>
+<p><strong>Copy Pose</strong> and <strong>Paste Pose</strong> take a pose to another frame, another scene or another character with the same joint names; <strong>Copy Animation</strong> and <strong>Paste Animation</strong> do the same for a piece of motion. Paste in local or world space, one undo, no confirmations. The tooltip on the button tells you what is in the buffer and where it came from.</p>
+<h3>Key Painter - coloured keys</h3>
+<p>Select keys, press a drop, and their ticks on the time slider turn orange, yellow, green. Key poses in one colour, breakdowns in another, the part to redo in a third. A double click on a colour selects the whole run - no marquee, no hunting in the Graph Editor. The animation does not change one bit, and the colour lives in the scene and travels with the file.</p>
+<h3>Timeline Bookmark - bookmarks on the time slider</h3>
+<p>Mark a frame or a range - "Hit", "Walk cycle", "Transition" - give it a label and a colour, and the bookmark shows up as a coloured bar along the bottom of the time slider. One press jumps to it and makes it the playback range; one button brings the old range back. A window lists every bookmark; they are stored in the scene.</p>
+<h3>Quick help - F1</h3>
+<p>F1 on the panel opens a cheat sheet right inside Maya: the block on the left, the command in the middle, a couple of lines and a before / after picture on the right. When you just need to recall what a button does, it is quicker than the full manual - and its link jumps straight to the right place there.</p>
 <h3>Hotkeys and settings</h3>
-<p>Every action can have a key of its own. The field tells you what Maya already does on that key and offers free ones in one click. Export the layout to a file and take it to another computer. A module you don't need is switched off as a whole: it leaves the panel, its keys go quiet, its code is not loaded.</p>
+<p>Every action can have a key of its own. The field tells you what Maya already does on that key and offers free ones in one click. Export the layout to a file and take it to another computer. A module you don't need is switched off as a whole: it leaves the panel, its keys go quiet, its code is not loaded. The panel's buttons align left, centre or right, and in a narrow Maya window they wrap to a second row.</p>
 <h3>What the panel does not do</h3>
-<p>It does not replace the Graph Editor: fine tangent work is still easier there. The interface is in English only. It runs in Maya 2019-2026 on Windows; Linux and macOS have not been tried. The only thing that goes online is Check for Updates - and all it does is open the program's page in your browser.</p>
+<p>It does not replace the Graph Editor: fine tangent work is still easier there. The interface is in English only. It runs in Maya 2019-2026 on Windows; the author has not tested it on Linux or macOS. The only thing that goes online is Check for Updates - and all it does is open the program's page in your browser.</p>
 <h3>At a glance</h3>
-<ul><li>Autodesk Maya 2019-2026, Windows</li><li>free, MIT license, open source</li><li>install: drag one file into the Maya window, for every Maya version at once</li><li>23 MB archive, with the Speed Retime lesson and its scene</li><li>English interface, manual and lesson in English and Russian</li></ul>
+<ul><li>Autodesk Maya 2019-2026, Windows</li><li>free, MIT license, open source</li><li>install: drag one file into the Maya window, for every Maya version at once</li><li>24 MB archive, with the Speed Retime lesson and its scene</li><li>English interface; quick help (F1), full manual and lesson in English and Russian</li></ul>
     </div>
     
     <button class="prose-more" type="button" onclick="toggleProse(this)" hidden>
@@ -588,6 +624,30 @@
     
     
     <div class="tuts">
+      
+      <figure class="tut" data-only="en">
+        <button class="tut-player" type="button" data-yt="WfrEAx822Bw" aria-label="eov animation tools 3.5 - five new tools">
+          <img src="https://i.ytimg.com/vi/WfrEAx822Bw/maxresdefault.jpg" alt="" loading="lazy"
+               onload="var q=['maxresdefault','sddefault','hqdefault'],i=q.findIndex(function(x){return this.src.indexOf(x)>0},this);if(i>=0&&i<2&&(event.type=='error'||this.naturalWidth<=120))this.src=this.src.replace(q[i],q[i+1])" onerror="var q=['maxresdefault','sddefault','hqdefault'],i=q.findIndex(function(x){return this.src.indexOf(x)>0},this);if(i>=0&&i<2&&(event.type=='error'||this.naturalWidth<=120))this.src=this.src.replace(q[i],q[i+1])">
+          <span class="tut-play"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11l9.5-5.5z"/></svg></span>
+        </button>
+        <figcaption class="tut-cap">
+          <span class="link-title"><span data-en="eov animation tools 3.5 - five new tools" data-ru="eov animation tools 3.5 - пять новых инструментов">eov animation tools 3.5 - five new tools</span></span>
+          <a class="link-meta tut-yt" href="https://youtu.be/WfrEAx822Bw" target="_blank" rel="noopener">YouTube · v3.5.0 ↗</a>
+        </figcaption>
+      </figure>
+      
+      <figure class="tut" data-only="ru">
+        <button class="tut-player" type="button" data-yt="xZCXLyJi6Rs" aria-label="eov animation tools 3.5 - five new tools">
+          <img src="https://i.ytimg.com/vi/xZCXLyJi6Rs/maxresdefault.jpg" alt="" loading="lazy"
+               onload="var q=['maxresdefault','sddefault','hqdefault'],i=q.findIndex(function(x){return this.src.indexOf(x)>0},this);if(i>=0&&i<2&&(event.type=='error'||this.naturalWidth<=120))this.src=this.src.replace(q[i],q[i+1])" onerror="var q=['maxresdefault','sddefault','hqdefault'],i=q.findIndex(function(x){return this.src.indexOf(x)>0},this);if(i>=0&&i<2&&(event.type=='error'||this.naturalWidth<=120))this.src=this.src.replace(q[i],q[i+1])">
+          <span class="tut-play"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11l9.5-5.5z"/></svg></span>
+        </button>
+        <figcaption class="tut-cap">
+          <span class="link-title"><span data-en="eov animation tools 3.5 - five new tools" data-ru="eov animation tools 3.5 - пять новых инструментов">eov animation tools 3.5 - five new tools</span></span>
+          <a class="link-meta tut-yt" href="https://youtu.be/xZCXLyJi6Rs" target="_blank" rel="noopener">YouTube · v3.5.0 ↗</a>
+        </figcaption>
+      </figure>
       
       <figure class="tut" data-only="en">
         <button class="tut-player" type="button" data-yt="_IeWDM51xXU" aria-label="eov animation tools 3.0 overview">
@@ -626,7 +686,7 @@
   <div class="section">
     <h2><span data-en="// Specs" data-ru="// Характеристики">// Specs</span></h2>
     <div class="specs">
-      <div class="spec-row"><div class="spec-key"><span data-en="Version" data-ru="Версия">Version</span></div><div class="spec-val"><span>3.0.1</span></div></div>
+      <div class="spec-row"><div class="spec-key"><span data-en="Version" data-ru="Версия">Version</span></div><div class="spec-val"><span>3.5.0</span></div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Platform" data-ru="Платформа">Platform</span></div><div class="spec-val">Autodesk Maya 2019–2026</div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Price" data-ru="Цена">Price</span></div><div class="spec-val"><span>Free (MIT)</span></div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Interface" data-ru="Язык интерфейса">Interface</span></div><div class="spec-val">EN</div></div>
@@ -652,9 +712,37 @@
       
       <div class="ver-row latest">
         <div class="ver-head">
+          <span class="ver-num">3.5.0</span>
+          <span class="ver-date">2026-11-30</span>
+          <span class="ver-tag"><span data-en="LATEST" data-ru="АКТУАЛЬНАЯ">LATEST</span></span>
+          
+          <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.5.0.zip" download>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
+            24.3 Mb
+          </a>
+          
+        </div>
+        
+        <div class="ver-what prose clampable" data-en="&lt;p&gt;What changed since 3.0.1.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Tangent Mode.&lt;/strong&gt; A row of buttons that sets the tangent type for every new key - Plateau, Linear, Stepped and the rest. Press one and animate as usual; press it again and Maya is back to the type from Preferences.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Curve Tools.&lt;/strong&gt; 17 clean-up commands under one button: Euler filter, crop the animation to a range, remove redundant keys, copy and paste keys, select by animation. Right-click repeats the last command.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pose Transfer.&lt;/strong&gt; Copy a pose or a piece of animation and paste it at another frame, in another scene or onto another character with the same joint names. One undo per paste.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Key Painter.&lt;/strong&gt; Colour the keys on the time slider to mark up key poses and breakdowns. A double click on a coloured tick selects the whole run of that colour. The colours live in the scene; the animation itself does not change.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Timeline Bookmark.&lt;/strong&gt; Named, coloured bookmarks on the time slider. Jump to one and it becomes the playback range; one button brings the old range back. Bookmarks are stored in the scene.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Quick help on F1.&lt;/strong&gt; A short card for every button right inside Maya, with a picture and a link to the full manual. Also Set -&amp;gt; Quick Help. English and Russian.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Button alignment.&lt;/strong&gt; Settings -&amp;gt; Panel -&amp;gt; Buttons: Left, Center or Right.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Maya start on macOS.&lt;/strong&gt; With 3.0.1, Maya 2027 on macOS could fail to start. The panel now waits until Maya's main window is up.&lt;/li&gt;&lt;li&gt;SM Tools Save As opens with the current scene's name and type already filled in.&lt;/li&gt;&lt;li&gt;Paste Pose and Paste Animation show the result at once, without scrubbing the time slider.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;How to update: drop EOV_Animation_Tools_drag_into_Maya.py from the new archive into Maya, press Update and restart Maya. Your settings and hotkeys are not touched.&lt;/p&gt;" data-ru="&lt;p&gt;Что изменилось после 3.0.1.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Tangent Mode.&lt;/strong&gt; Ряд кнопок, задающий тип касательных для всех новых ключей - Plateau, Linear, Stepped и остальные. Нажали кнопку и анимируете как обычно; нажали ещё раз - вернулся тип из Preferences.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Curve Tools.&lt;/strong&gt; 17 команд чистки под одной кнопкой: Euler-фильтр, обрезка анимации по участку, удаление лишних ключей, копирование и вставка ключей, выделение по анимации. Правый клик повторяет последнюю команду.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pose Transfer.&lt;/strong&gt; Скопировать позу или кусок анимации и вставить в другой кадр, в другую сцену или на другого персонажа с такими же именами костей. Каждая вставка - один шаг отмены.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Key Painter.&lt;/strong&gt; Цветные ключи на таймлайне для разметки ключевых поз и брейкдаунов. Двойной клик по цветному тику выделяет весь участок этого цвета. Цвета хранятся в сцене, сама анимация не меняется.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Timeline Bookmark.&lt;/strong&gt; Закладки с подписью и цветом на таймлайне. Переход к закладке делает её диапазоном проигрывания, прежний диапазон возвращается одной кнопкой. Закладки хранятся в сцене.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Краткая справка по F1.&lt;/strong&gt; Карточка на каждую кнопку прямо в Maya, с картинкой и ссылкой на полную справку. Также Set -&amp;gt; Quick Help. На русском и английском.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Выравнивание кнопок.&lt;/strong&gt; Settings -&amp;gt; Panel -&amp;gt; Buttons: Left, Center или Right.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Запуск Maya на macOS.&lt;/strong&gt; С версией 3.0.1 Maya 2027 на macOS могла не запуститься. Теперь панель ждёт, пока появится главное окно Maya.&lt;/li&gt;&lt;li&gt;Save As в SM Tools открывается с уже вписанным именем и типом текущей сцены.&lt;/li&gt;&lt;li&gt;После Paste Pose и Paste Animation результат виден сразу, без прокрутки таймлайна.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Как обновиться: перетащите EOV_Animation_Tools_drag_into_Maya.py из нового архива в Maya, нажмите Update и перезапустите Maya. Настройки и горячие клавиши не трогаются.&lt;/p&gt;"><p>What changed since 3.0.1.</p>
+<ul><li><strong>Tangent Mode.</strong> A row of buttons that sets the tangent type for every new key - Plateau, Linear, Stepped and the rest. Press one and animate as usual; press it again and Maya is back to the type from Preferences.</li><li><strong>Curve Tools.</strong> 17 clean-up commands under one button: Euler filter, crop the animation to a range, remove redundant keys, copy and paste keys, select by animation. Right-click repeats the last command.</li><li><strong>Pose Transfer.</strong> Copy a pose or a piece of animation and paste it at another frame, in another scene or onto another character with the same joint names. One undo per paste.</li><li><strong>Key Painter.</strong> Colour the keys on the time slider to mark up key poses and breakdowns. A double click on a coloured tick selects the whole run of that colour. The colours live in the scene; the animation itself does not change.</li><li><strong>Timeline Bookmark.</strong> Named, coloured bookmarks on the time slider. Jump to one and it becomes the playback range; one button brings the old range back. Bookmarks are stored in the scene.</li><li><strong>Quick help on F1.</strong> A short card for every button right inside Maya, with a picture and a link to the full manual. Also Set -&gt; Quick Help. English and Russian.</li><li><strong>Button alignment.</strong> Settings -&gt; Panel -&gt; Buttons: Left, Center or Right.</li><li><strong>Maya start on macOS.</strong> With 3.0.1, Maya 2027 on macOS could fail to start. The panel now waits until Maya's main window is up.</li><li>SM Tools Save As opens with the current scene's name and type already filled in.</li><li>Paste Pose and Paste Animation show the result at once, without scrubbing the time slider.</li></ul>
+<p>How to update: drop EOV_Animation_Tools_drag_into_Maya.py from the new archive into Maya, press Update and restart Maya. Your settings and hotkeys are not touched.</p></div>
+        <button class="prose-more" type="button" onclick="toggleProse(this)" hidden>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg>
+          <span class="on-closed"><span data-en="Read more" data-ru="Развернуть">Read more</span></span>
+          <span class="on-open"><span data-en="Show less" data-ru="Свернуть">Show less</span></span>
+        </button>
+        
+      </div>
+      
+      <div class="ver-row">
+        <div class="ver-head">
           <span class="ver-num">3.0.1</span>
           <span class="ver-date">2026-11-28</span>
-          <span class="ver-tag"><span data-en="LATEST" data-ru="АКТУАЛЬНАЯ">LATEST</span></span>
+          
           
           <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.0.1.zip" download>
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
@@ -723,7 +811,7 @@
 <footer>
   <div class="wrap">
     <span><a href="index.html">e.melnikov.dev</a> <span data-en="— free software, no catch" data-ru="— бесплатные программы, без подвоха">— free software, no catch</span></span>
-    <span>eov animation tools v3.0.1 · 2026-11-28</span>
+    <span>eov animation tools v3.5.0 · 2026-11-30</span>
   </div>
 </footer>
 
