@@ -382,6 +382,58 @@
       
       
       <div class="news-item is-update">
+        <div class="news-card clickable" data-href="eov-video-editor-versions.html">
+          <div class="news-body">
+          <div class="news-top">
+            <span class="news-icon">🎬</span>
+            <span class="news-title"><span data-en="EOV Video Editor" data-ru="EOV Video Editor">EOV Video Editor</span><span class="ver">v1.0.55</span></span>
+            <span class="type-badge update"><span data-en="Update" data-ru="Обновление">Update</span></span>
+            <span class="news-date">2026-11-30</span>
+          </div>
+          
+          <div class="news-desc" data-en="&lt;p&gt;What changed since 1.0.52.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Smart Mode for long takes.&lt;/strong&gt; A button above the track headers; while it is on, SMART MODE shows beside the timecode. Delete a piece and the gap closes on its picture and sound tracks (music and titles on other tracks stay put). Drag a clip and everything to the right of it follows. Pull a clip's edge and its neighbours move along. The razor scrubs: the monitor shows the frame under it, and a click cuts exactly there.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Clip groups.&lt;/strong&gt; Ctrl+G groups the selected pieces, Ctrl+Shift+G takes the group apart; both are in the clip's right-click menu too. A group is always visible: a bar of its own colour over its pieces and a chip with its name (double-click to rename). A click takes the whole group, Alt+click one piece; a group moves and is deleted as one.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Group export.&lt;/strong&gt; On the Export page, Files: Group export saves every group and every clip outside a group as its own file, the pieces of a group back to back. Where it can, it copies without re-encoding (how much earlier a copy starts, to the nearest key frame, is shown in the list); a piece that cannot be copied is re-encoded and marked so.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;No re-encoding for many pieces.&lt;/strong&gt; The &quot;No re-encoding (copy streams)&quot; box now works for a whole cut-up timeline, not only for one clip: each piece is cut from a key frame and joined with no drift at the seams. A line under the box says whether it can be done here, and if not, why.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Delete removes everything selected&lt;/strong&gt;, not only the main clip.&lt;/li&gt;&lt;li&gt;The razor sticks to the playhead when Snap is on, as in Premiere.&lt;/li&gt;&lt;li&gt;Export page: Folder opens a Save As window (folder and name at once); a new box &quot;Next to the source file, as &amp;lt;name&amp;gt;_edit&quot;.&lt;/li&gt;&lt;li&gt;Help &amp;gt; Check for Updates... opens the release page.&lt;/li&gt;&lt;li&gt;Agent API: group_clips, ungroup, rename_group and export with files=&quot;separate&quot; - an AI agent can group pieces and save them as separate files.&lt;/li&gt;&lt;li&gt;Manual: new sections Smart Mode and Groups and Group export, in Russian and English.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;How to update: close the program, delete everything in its folder except settings.json (above all _internal), unpack the new archive to the same place. Your projects are not touched.&lt;/p&gt;" data-ru="&lt;p&gt;Что изменилось после 1.0.52.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Смарт-режим для длинных записей.&lt;/strong&gt; Кнопка над заголовками дорожек; пока он включён, у тайм-кода горит SMART MODE. Удалили кусок - дыра закрылась на дорожках его картинки и звука (музыка и титры на других дорожках остаются на месте). Сдвинули клип - всё, что правее, едет следом. Потянули край клипа - соседи сдвигаются вместе с ним. Лезвие «скраббит»: монитор показывает кадр под ним, щелчок режет ровно по этому кадру.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Группы клипов.&lt;/strong&gt; Ctrl+G группирует выделенные куски, Ctrl+Shift+G разбирает группу; то же в меню клипа по правой кнопке. Группу видно всегда: полоса её цвета над кусками и плашка с именем (двойной щелчок - переименовать). Щелчок берёт всю группу, Alt+щелчок - один кусок; группа двигается и удаляется целиком.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Групповой экспорт.&lt;/strong&gt; На странице «Экспорт» - «Файлы: Групповой экспорт»: каждая группа и каждый клип вне группы сохраняются отдельным файлом, куски группы идут вплотную. Где можно - копией, без пережатия (насколько раньше начнётся копия, до ближайшего ключевого кадра, видно в списке); кусок, который копией не сохранить, пережимается с пометкой.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Без пережатия - из многих кусков.&lt;/strong&gt; Галочка «Без пережатия (копирование потоков)» теперь работает для целого нарезанного таймлайна, а не только для одного клипа: каждый кусок режется с ключевого кадра и склеивается без набега на стыках. Под галочкой строка - можно ли здесь так сохранить, а если нет, то почему.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Delete удаляет всё выделенное&lt;/strong&gt;, а не только главный клип.&lt;/li&gt;&lt;li&gt;Лезвие прилипает к плейхеду при включённой привязке, как в Premiere.&lt;/li&gt;&lt;li&gt;Страница «Экспорт»: «Папка» открывает окно «Сохранить как» (папка и имя сразу); новая галочка «Рядом с исходником, как &amp;lt;имя&amp;gt;_edit».&lt;/li&gt;&lt;li&gt;Справка &amp;gt; «Проверить обновления...» открывает страницу выпуска.&lt;/li&gt;&lt;li&gt;Agent API: group_clips, ungroup, rename_group и export с files=&quot;separate&quot; - нейросеть умеет группировать куски и сохранять их отдельными файлами.&lt;/li&gt;&lt;li&gt;Справка: новые разделы «Смарт-режим» и «Группы и групповой экспорт», на русском и английском.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Как обновиться: закройте программу, удалите в её папке всё, кроме settings.json (прежде всего _internal), и распакуйте новый архив туда же. Ваши проекты не трогаются.&lt;/p&gt;"><p>What changed since 1.0.52.</p>
+<ul><li><strong>Smart Mode for long takes.</strong> A button above the track headers; while it is on, SMART MODE shows beside the timecode. Delete a piece and the gap closes on its picture and sound tracks (music and titles on other tracks stay put). Drag a clip and everything to the right of it follows. Pull a clip's edge and its neighbours move along. The razor scrubs: the monitor shows the frame under it, and a click cuts exactly there.</li><li><strong>Clip groups.</strong> Ctrl+G groups the selected pieces, Ctrl+Shift+G takes the group apart; both are in the clip's right-click menu too. A group is always visible: a bar of its own colour over its pieces and a chip with its name (double-click to rename). A click takes the whole group, Alt+click one piece; a group moves and is deleted as one.</li><li><strong>Group export.</strong> On the Export page, Files: Group export saves every group and every clip outside a group as its own file, the pieces of a group back to back. Where it can, it copies without re-encoding (how much earlier a copy starts, to the nearest key frame, is shown in the list); a piece that cannot be copied is re-encoded and marked so.</li><li><strong>No re-encoding for many pieces.</strong> The "No re-encoding (copy streams)" box now works for a whole cut-up timeline, not only for one clip: each piece is cut from a key frame and joined with no drift at the seams. A line under the box says whether it can be done here, and if not, why.</li><li><strong>Delete removes everything selected</strong>, not only the main clip.</li><li>The razor sticks to the playhead when Snap is on, as in Premiere.</li><li>Export page: Folder opens a Save As window (folder and name at once); a new box "Next to the source file, as &lt;name&gt;_edit".</li><li>Help &gt; Check for Updates... opens the release page.</li><li>Agent API: group_clips, ungroup, rename_group and export with files="separate" - an AI agent can group pieces and save them as separate files.</li><li>Manual: new sections Smart Mode and Groups and Group export, in Russian and English.</li></ul>
+<p>How to update: close the program, delete everything in its folder except settings.json (above all _internal), unpack the new archive to the same place. Your projects are not touched.</p></div>
+          
+          <button class="news-more" type="button" onclick="toggleNewsDesc(this)" hidden>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg>
+            <span class="on-closed"><span data-en="Read more" data-ru="Читать дальше">Read more</span></span>
+            <span class="on-open"><span data-en="Collapse" data-ru="Свернуть">Collapse</span></span>
+          </button>
+          
+          <div class="news-actions">
+            
+              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/eov-video-editor/EOVVideoEditor-1.0.55.zip" download>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
+                <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
+              </a>
+              
+              <a class="btn-news secondary" href="eov-video-editor-versions.html">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg>
+                <span data-en="DETAILS" data-ru="ПОДРОБНЕЕ">DETAILS</span>
+              </a>
+              
+              
+            
+          </div>
+          </div>
+          
+          <div class="news-thumb"><img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/eov-video-editor/EOVVideoEditor_poster.jpg" alt="EOV Video Editor" data-only="en"><img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/eov-video-editor/EOVVideoEditor_poster_ru.jpg" alt="EOV Video Editor" data-only="ru"></div>
+          
+        </div>
+      </div>
+      
+      
+      
+      
+      
+      
+      
+      <div class="news-item is-update">
         <div class="news-card clickable" data-href="EOV_Animation_Tools-versions.html">
           <div class="news-body">
           <div class="news-top">
@@ -584,7 +636,7 @@
           
           <div class="news-actions">
             
-              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/eov-video-editor/EOVVideoEditor-1.0.52.zip" download>
+              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/eov-video-editor/EOVVideoEditor-1.0.55.zip" download>
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
                 <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
               </a>
