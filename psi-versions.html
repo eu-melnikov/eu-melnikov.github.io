@@ -333,6 +333,8 @@
     transition: color .2s, border-color .2s;
   }
   .ver-get svg { width: 13px; height: 13px; }
+  .ver-gets { margin-left: auto; display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+  .ver-gets .ver-get { margin-left: 0; }
   .ver-get:hover { color: var(--accent); border-color: rgba(0,229,255,.45); }
   .ver-row.latest .ver-get { color: var(--accent); border-color: rgba(0,229,255,.35); }
   .ver-row.latest .ver-get:hover { border-color: rgba(0,229,255,.75); }
@@ -392,7 +394,7 @@
   .versions.show-all + .ver-toggle .on-open { display: inline; }
   .versions.show-all + .ver-toggle .on-closed { display: none; }
 
-  @media (max-width: 560px) { .ver-get { margin-left: 0; } }
+  @media (max-width: 560px) { .ver-get, .ver-gets { margin-left: 0; } }
 
   /* ── подвал ── */
   footer {
@@ -419,6 +421,8 @@
 </style>
 </head>
 <body>
+
+
 
 
 
@@ -465,7 +469,14 @@
       
       <a class="btn btn-main" href="#download">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
-        <span data-en="DOWNLOAD FREE" data-ru="СКАЧАТЬ БЕСПЛАТНО">DOWNLOAD FREE</span>
+        <span data-en="DOWNLOAD FOR WINDOWS" data-ru="СКАЧАТЬ ДЛЯ WINDOWS">DOWNLOAD FOR WINDOWS</span>
+      </a>
+      
+      
+      
+      <a class="btn btn-main" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/PSI/PSI-macOS.zip" download>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
+        <span data-en="DOWNLOAD FOR macOS" data-ru="СКАЧАТЬ ДЛЯ macOS">DOWNLOAD FOR macOS</span>
       </a>
       
       
@@ -585,6 +596,8 @@
 
     
     
+    
+    
     <div class="actions" style="margin-top:0">
       
       <a class="btn btn-main" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/PSI/PSI_PictSnapIndex.zip" download>
@@ -594,9 +607,9 @@
       
       
       
-      <a class="btn" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/PSI/PSI-macOS.zip" download>
+      <a class="btn btn-main" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/PSI/PSI-macOS.zip" download>
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
-        <span data-en="DOWNLOAD macOS" data-ru="СКАЧАТЬ для macOS">DOWNLOAD macOS</span>
+        <span data-en="DOWNLOAD FOR macOS" data-ru="СКАЧАТЬ ДЛЯ macOS">DOWNLOAD FOR macOS</span>
       </a>
       
     </div>

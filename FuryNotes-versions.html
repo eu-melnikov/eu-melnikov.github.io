@@ -333,6 +333,8 @@
     transition: color .2s, border-color .2s;
   }
   .ver-get svg { width: 13px; height: 13px; }
+  .ver-gets { margin-left: auto; display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+  .ver-gets .ver-get { margin-left: 0; }
   .ver-get:hover { color: var(--accent); border-color: rgba(0,229,255,.45); }
   .ver-row.latest .ver-get { color: var(--accent); border-color: rgba(0,229,255,.35); }
   .ver-row.latest .ver-get:hover { border-color: rgba(0,229,255,.75); }
@@ -392,7 +394,7 @@
   .versions.show-all + .ver-toggle .on-open { display: inline; }
   .versions.show-all + .ver-toggle .on-closed { display: none; }
 
-  @media (max-width: 560px) { .ver-get { margin-left: 0; } }
+  @media (max-width: 560px) { .ver-get, .ver-gets { margin-left: 0; } }
 
   /* ── подвал ── */
   footer {
@@ -419,6 +421,8 @@
 </style>
 </head>
 <body>
+
+
 
 
 
@@ -467,6 +471,8 @@
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
         <span data-en="DOWNLOAD FREE" data-ru="СКАЧАТЬ БЕСПЛАТНО">DOWNLOAD FREE</span>
       </a>
+      
+      
       
       
       <a class="btn" href="#tutorials">
@@ -1228,6 +1234,8 @@
     
     
 
+    
+    
     
     
   </div>

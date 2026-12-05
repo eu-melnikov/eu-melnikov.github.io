@@ -333,6 +333,8 @@
     transition: color .2s, border-color .2s;
   }
   .ver-get svg { width: 13px; height: 13px; }
+  .ver-gets { margin-left: auto; display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+  .ver-gets .ver-get { margin-left: 0; }
   .ver-get:hover { color: var(--accent); border-color: rgba(0,229,255,.45); }
   .ver-row.latest .ver-get { color: var(--accent); border-color: rgba(0,229,255,.35); }
   .ver-row.latest .ver-get:hover { border-color: rgba(0,229,255,.75); }
@@ -392,7 +394,7 @@
   .versions.show-all + .ver-toggle .on-open { display: inline; }
   .versions.show-all + .ver-toggle .on-closed { display: none; }
 
-  @media (max-width: 560px) { .ver-get { margin-left: 0; } }
+  @media (max-width: 560px) { .ver-get, .ver-gets { margin-left: 0; } }
 
   /* ── подвал ── */
   footer {
@@ -429,6 +431,8 @@
 
 
 
+
+
 <!-- ── Nav ── -->
 <nav>
   <div class="wrap">
@@ -452,7 +456,7 @@
   <!-- ── Hero ── -->
   <div class="hero">
     <div class="hero-meta">
-      <b>v1.24.1</b><em>·</em>Windows / Maya 2019+<em>·</em><i><span data-en="Free" data-ru="Бесплатно">Free</span></i><em>·</em>172 Mb
+      <b>v1.24.1</b><em>·</em>Windows / macOS / Maya 2019+<em>·</em><i><span data-en="Free" data-ru="Бесплатно">Free</span></i><em>·</em>172 Mb
     </div>
 
     <h1><strong>Frames Commander <span class="h1-ver">v1.24.1</span></strong></h1>
@@ -465,7 +469,14 @@
       
       <a class="btn btn-main" href="#download">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
-        <span data-en="DOWNLOAD FREE" data-ru="СКАЧАТЬ БЕСПЛАТНО">DOWNLOAD FREE</span>
+        <span data-en="DOWNLOAD FOR WINDOWS" data-ru="СКАЧАТЬ ДЛЯ WINDOWS">DOWNLOAD FOR WINDOWS</span>
+      </a>
+      
+      
+      
+      <a class="btn btn-main" href="#download">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
+        <span data-en="DOWNLOAD FOR macOS" data-ru="СКАЧАТЬ ДЛЯ macOS">DOWNLOAD FOR macOS</span>
       </a>
       
       
@@ -694,10 +705,19 @@
           <span class="ver-date">2026-12-04</span>
           <span class="ver-tag"><span data-en="LATEST" data-ru="АКТУАЛЬНАЯ">LATEST</span></span>
           
-          <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/fcmd/FramesCommander-1.24.1.zip" download>
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
-            172 Mb
-          </a>
+          
+          <span class="ver-gets">
+            
+            <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/fcmd/FramesCommander-1.24.1.zip" download>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
+              Windows · 172 Mb
+            </a>
+            
+            <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/fcmd/FramesCommander-1.24.1-macOS.dmg" download>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
+              macOS · 219 Mb
+            </a>
+          </span>
           
         </div>
         
@@ -1170,6 +1190,8 @@
     
     
 
+    
+    
     
     
   </div>
