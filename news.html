@@ -386,6 +386,58 @@
           <div class="news-body">
           <div class="news-top">
             <span class="news-icon">🎚️</span>
+            <span class="news-title"><span data-en="eov animation tools" data-ru="eov animation tools">eov animation tools</span><span class="ver">v3.9.0</span></span>
+            <span class="type-badge update"><span data-en="Update" data-ru="Обновление">Update</span></span>
+            <span class="news-date">2026-12-09</span>
+          </div>
+          
+          <div class="news-desc" data-en="&lt;p&gt;What changed since 3.8.2.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Tweener on the yellow slider.&lt;/strong&gt; A key between its neighbor keys at the share you pick: a click on the handle puts it exactly halfway, a click on the marks gives 1/8, 1/6, 1/4, 1/3 to one side and 2/3, 3/4, 5/6, 7/8 to the other, a drag gives any share. With no keys selected it works on the current frame: one click sets a breakdown key on every animated channel of the selected objects. Right-click the yellow slider and pick Tweener.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tweener World Space.&lt;/strong&gt; The same tweener, but the pose is worked out in world space: the object goes on a straight line between its world positions on the neighbor keys, rotation takes the shortest way, with no gimbal flips. Parents and children can be selected together.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Alt + drag on the yellow slider is Tweener for that one drag,&lt;/strong&gt; whatever mode the slider is in - as in animBot. Let go, and the slider's own mode is back.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Overshoot: the sliders go past 100%.&lt;/strong&gt; The arrows button right before the blue slider (also a check in the right-click menu, a tick in Settings &amp;gt; Panel and a hotkey). The yellow slider goes to 200%, the blue one to 150% (Pull | Push to 200%) - the same ends as in animBot. The manual has a new section about it, with curve pictures: Set &amp;gt; User Manual &amp;gt; Overshoot.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hotkeys for the sliders:&lt;/strong&gt; Tweener 1/2 and Tweener World Space 1/2 without touching the slider, Overshoot on / off (Settings &amp;gt; Hotkeys, group SLIDERS).&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The sliders are faster on a heavy rig.&lt;/strong&gt; On a character with 90 controls, pressing a slider is 3-4 times faster and letting go 5 times faster. The tool's log file no longer grows by a thousand lines with every drag. Selecting a whole rig no longer waits for Key Painter when no keys are painted.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fixed: Maya stuttered about twice a second while the panel was open&lt;/strong&gt; (most of all in Maya 2019 and 2020). The Panel button of the Timeline Bookmark block looked for its window in too heavy a way. Thanks to the user who described it so precisely.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;How to update: drop EOV_Animation_Tools_drag_into_Maya.py from the new archive into Maya, press Update and restart Maya. Your settings and hotkeys are not touched.&lt;/p&gt;" data-ru="&lt;p&gt;Что изменилось после 3.8.2.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Твинер на жёлтом слайдере.&lt;/strong&gt; Ключ между соседними ключами в нужной доле: клик по ручке - ровно посередине, клик по точкам - 1/8, 1/6, 1/4, 1/3 в одну сторону и 2/3, 3/4, 5/6, 7/8 в другую, протяжка - любая доля. Без выделенных ключей работает на текущем кадре: один клик - брейкдаун во все анимированные каналы выделенных объектов. Правая кнопка по жёлтому слайдеру - Tweener.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tweener World Space.&lt;/strong&gt; Тот же твинер, но поза считается в мире: объект идёт по прямой между своими мировыми положениями на соседних ключах, поворот - кратчайшим путём, без переворотов. Можно выделить и родителя, и ребёнка.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Alt + протяжка жёлтого слайдера - твинер на одну протяжку,&lt;/strong&gt; в каком бы режиме слайдер ни был, как в animBot. Отпустили - режим прежний.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Overshoot: слайдеры за 100%.&lt;/strong&gt; Кнопка со стрелками прямо перед синим слайдером (ещё галочка в меню правой кнопки, галочка в Settings &amp;gt; Panel и хоткей). Жёлтый слайдер идёт до 200%, синий - до 150% (Pull | Push - до 200%), края как у animBot. В справке про него новый раздел с картинками кривых: Set &amp;gt; User Manual &amp;gt; Overshoot.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Хоткеи для слайдеров:&lt;/strong&gt; Tweener 1/2 и Tweener World Space 1/2 без слайдера, Overshoot вкл / выкл (Settings &amp;gt; Hotkeys, группа SLIDERS).&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Слайдеры быстрее на тяжёлом риге.&lt;/strong&gt; На персонаже с 90 контролами нажатие на слайдер в 3-4 раза быстрее, отпускание - в 5 раз. Лог тула больше не прибавляет по тысяче строк на каждую протяжку. Выделение всего рига больше не ждёт Key Painter, когда раскрашенных ключей нет.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Исправлено: Maya подтормаживала примерно каждые полсекунды, пока открыта панель&lt;/strong&gt; (сильнее всего в Maya 2019 и 2020). Так кнопка Panel блока Timeline Bookmark искала своё окно. Спасибо пользователю за точное описание.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Как обновиться: перетащите EOV_Animation_Tools_drag_into_Maya.py из нового архива в Maya, нажмите Update и перезапустите Maya. Настройки и горячие клавиши не трогаются.&lt;/p&gt;"><p>What changed since 3.8.2.</p>
+<ul><li><strong>Tweener on the yellow slider.</strong> A key between its neighbor keys at the share you pick: a click on the handle puts it exactly halfway, a click on the marks gives 1/8, 1/6, 1/4, 1/3 to one side and 2/3, 3/4, 5/6, 7/8 to the other, a drag gives any share. With no keys selected it works on the current frame: one click sets a breakdown key on every animated channel of the selected objects. Right-click the yellow slider and pick Tweener.</li><li><strong>Tweener World Space.</strong> The same tweener, but the pose is worked out in world space: the object goes on a straight line between its world positions on the neighbor keys, rotation takes the shortest way, with no gimbal flips. Parents and children can be selected together.</li><li><strong>Alt + drag on the yellow slider is Tweener for that one drag,</strong> whatever mode the slider is in - as in animBot. Let go, and the slider's own mode is back.</li><li><strong>Overshoot: the sliders go past 100%.</strong> The arrows button right before the blue slider (also a check in the right-click menu, a tick in Settings &gt; Panel and a hotkey). The yellow slider goes to 200%, the blue one to 150% (Pull | Push to 200%) - the same ends as in animBot. The manual has a new section about it, with curve pictures: Set &gt; User Manual &gt; Overshoot.</li><li><strong>Hotkeys for the sliders:</strong> Tweener 1/2 and Tweener World Space 1/2 without touching the slider, Overshoot on / off (Settings &gt; Hotkeys, group SLIDERS).</li><li><strong>The sliders are faster on a heavy rig.</strong> On a character with 90 controls, pressing a slider is 3-4 times faster and letting go 5 times faster. The tool's log file no longer grows by a thousand lines with every drag. Selecting a whole rig no longer waits for Key Painter when no keys are painted.</li><li><strong>Fixed: Maya stuttered about twice a second while the panel was open</strong> (most of all in Maya 2019 and 2020). The Panel button of the Timeline Bookmark block looked for its window in too heavy a way. Thanks to the user who described it so precisely.</li></ul>
+<p>How to update: drop EOV_Animation_Tools_drag_into_Maya.py from the new archive into Maya, press Update and restart Maya. Your settings and hotkeys are not touched.</p></div>
+          
+          <button class="news-more" type="button" onclick="toggleNewsDesc(this)" hidden>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg>
+            <span class="on-closed"><span data-en="Read more" data-ru="Читать дальше">Read more</span></span>
+            <span class="on-open"><span data-en="Collapse" data-ru="Свернуть">Collapse</span></span>
+          </button>
+          
+          <div class="news-actions">
+            
+              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.9.0.zip" download>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
+                <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
+              </a>
+              
+              <a class="btn-news secondary" href="EOV_Animation_Tools-versions.html">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg>
+                <span data-en="DETAILS" data-ru="ПОДРОБНЕЕ">DETAILS</span>
+              </a>
+              
+              
+            
+          </div>
+          </div>
+          
+          <div class="news-thumb"><img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools_poster.jpg" alt="eov animation tools" data-only="en"><img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools_poster_ru.jpg" alt="eov animation tools" data-only="ru"></div>
+          
+        </div>
+      </div>
+      
+      
+      
+      
+      
+      
+      
+      <div class="news-item is-update">
+        <div class="news-card clickable" data-href="EOV_Animation_Tools-versions.html">
+          <div class="news-body">
+          <div class="news-top">
+            <span class="news-icon">🎚️</span>
             <span class="news-title"><span data-en="eov animation tools" data-ru="eov animation tools">eov animation tools</span><span class="ver">v3.8.2</span></span>
             <span class="type-badge update"><span data-en="Update" data-ru="Обновление">Update</span></span>
             <span class="news-date">2026-12-08</span>
@@ -407,7 +459,7 @@
           
           <div class="news-actions">
             
-              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.8.2.zip" download>
+              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.9.0.zip" download>
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
                 <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
               </a>
@@ -459,7 +511,7 @@
           
           <div class="news-actions">
             
-              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.8.2.zip" download>
+              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.9.0.zip" download>
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
                 <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
               </a>
@@ -514,7 +566,7 @@
           
           <div class="news-actions">
             
-              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.8.2.zip" download>
+              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.9.0.zip" download>
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
                 <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
               </a>
@@ -569,7 +621,7 @@
           
           <div class="news-actions">
             
-              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.8.2.zip" download>
+              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.9.0.zip" download>
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
                 <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
               </a>
@@ -624,7 +676,7 @@
           
           <div class="news-actions">
             
-              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.8.2.zip" download>
+              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.9.0.zip" download>
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
                 <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
               </a>
@@ -676,7 +728,7 @@
           
           <div class="news-actions">
             
-              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.8.2.zip" download>
+              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.9.0.zip" download>
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
                 <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
               </a>
@@ -962,7 +1014,7 @@
           
           <div class="news-actions">
             
-              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.8.2.zip" download>
+              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.9.0.zip" download>
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
                 <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
               </a>
@@ -1014,7 +1066,7 @@
           
           <div class="news-actions">
             
-              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.8.2.zip" download>
+              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.9.0.zip" download>
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
                 <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
               </a>
@@ -2349,7 +2401,7 @@
           
           <div class="news-actions">
             
-              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.8.2.zip" download>
+              <a class="btn-news primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.9.0.zip" download>
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
                 <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
               </a>
