@@ -623,6 +623,8 @@
     border-color: rgba(0,229,255,.5);
     color: var(--accent);
   }
+  /* черта между платформами и «кому» */
+  .filter-sep { width: 1px; align-self: stretch; margin: 4px 6px; background: var(--border); }
   .card[data-cat] { transition: opacity .2s, transform .2s; }
   .card.hidden { display: none; }
 
@@ -1015,6 +1017,10 @@
         <button class="filter-btn" data-filter="windows"><span data-en="WINDOWS" data-ru="WINDOWS">WINDOWS</span></button>
         <button class="filter-btn" data-filter="macos"><span data-en="macOS" data-ru="macOS">macOS</span></button>
         <button class="filter-btn" data-filter="maya"><span data-en="MAYA SCRIPTS" data-ru="СКРИПТЫ MAYA">MAYA SCRIPTS</span></button>
+        <span class="filter-sep" aria-hidden="true"></span>
+        <button class="filter-btn" data-filter="anim"><span data-en="FOR ANIMATORS" data-ru="АНИМАТОРАМ">FOR ANIMATORS</span></button>
+        <button class="filter-btn" data-filter="prod"><span data-en="FOR PRODUCERS" data-ru="ПРОДЮСЕРАМ">FOR PRODUCERS</span></button>
+        <button class="filter-btn" data-filter="muggle"><span data-en="FOR MUGGLES" data-ru="МАГГЛАМ">FOR MUGGLES</span></button>
         <span class="catalog-count" id="catalog-count" role="status" hidden><span data-en="Found:" data-ru="Найдено:">Found:</span> <span id="catalog-count-n"></span></span>
       </div>
       <div class="grid">
@@ -1022,7 +1028,7 @@
 
       
       
-      <a class="card" data-cat="windows" href="eov-video-editor-versions.html">
+      <a class="card" data-cat="windows muggle" href="eov-video-editor-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/eov-video-editor/EOVVideoEditor_poster.jpg" alt="EOV Video Editor" loading="lazy" data-only="en">
@@ -1051,7 +1057,7 @@
 
       
       
-      <a class="card" data-cat="windows maya" href="EOV_Loco_Speed-versions.html">
+      <a class="card" data-cat="windows maya anim" href="EOV_Loco_Speed-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Loco_Speed/EovLocoSpeed_poster.jpg" alt="EOV Loco Speed" loading="lazy" data-only="en">
@@ -1082,7 +1088,7 @@
 
       
       
-      <a class="card" data-cat="windows maya" href="MirrorAction-versions.html">
+      <a class="card" data-cat="windows maya anim" href="MirrorAction-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/MirrorAction/MirrorAction_poster.jpg" alt="MirrorAction" loading="lazy">
@@ -1111,7 +1117,7 @@
 
       
       
-      <a class="card" data-cat="windows" href="EOVBoard-versions.html">
+      <a class="card" data-cat="windows prod muggle" href="EOVBoard-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVBoard/EOVBoard_poster.jpg" alt="EOV Board" loading="lazy" data-only="en">
@@ -1140,7 +1146,7 @@
 
       
       
-      <a class="card" data-cat="windows maya" href="EOV_Cam_Create-versions.html">
+      <a class="card" data-cat="windows maya anim" href="EOV_Cam_Create-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Cam_Create/EOV_Cam_Create_poster.jpg" alt="EOV Cam Create" loading="lazy" data-only="en">
@@ -1171,7 +1177,7 @@
 
       
       
-      <a class="card" data-cat="windows maya" href="eov_car_simulation-versions.html">
+      <a class="card" data-cat="windows maya anim" href="eov_car_simulation-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/eov_car_simulation/EOVCarSimulation_poster.jpg" alt="EOV Car Simulation" loading="lazy" data-only="en">
@@ -1208,7 +1214,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="EOV_Rig_Helper-versions.html">
+      <a class="card" data-cat="windows maya anim" href="EOV_Rig_Helper-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Rig_Helper/EOV_Rig_Helper_poster.jpg" alt="EOV Rig Helper" loading="lazy" data-only="en">
@@ -1245,7 +1251,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="EOV_Animation_Tools-versions.html">
+      <a class="card" data-cat="windows maya anim" href="EOV_Animation_Tools-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools_poster.jpg" alt="eov animation tools" loading="lazy" data-only="en">
@@ -1282,7 +1288,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="EOV_Curve_Painter-versions.html">
+      <a class="card" data-cat="windows maya anim" href="EOV_Curve_Painter-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Curve_Painter/EOV_Curve_Painter_poster.jpg" alt="EOV Curve Painter" loading="lazy" data-only="en">
@@ -1319,7 +1325,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="EOVNetPulse-versions.html">
+      <a class="card" data-cat="windows muggle" href="EOVNetPulse-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVNetPulse/EOVNetPulse_poster.jpg" alt="EOV NetPulse" loading="lazy" data-only="en">
@@ -1348,7 +1354,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="EOV_Joint_Size-versions.html">
+      <a class="card" data-cat="windows maya anim" href="EOV_Joint_Size-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Joint_Size/EOV_Joint_Size_poster.jpg" alt="EOV Joint Size" loading="lazy" data-only="en">
@@ -1385,7 +1391,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="EOVNotifyForJira-versions.html">
+      <a class="card" data-cat="windows prod" href="EOVNotifyForJira-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVNotifyForJira/EOVNotifyForJira_poster.jpg" alt="EOV Notify for Jira" loading="lazy" data-only="en">
@@ -1414,7 +1420,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="eov_shelf_manager-versions.html">
+      <a class="card" data-cat="windows maya anim" href="eov_shelf_manager-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/eov_shelf_manager/EOVShelfManager_poster.jpg" alt="EOV Shelf Manager" loading="lazy" data-only="en">
@@ -1451,7 +1457,7 @@ Free, MIT, open source. Maya 2019–2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="EOVTasks-versions.html">
+      <a class="card" data-cat="windows prod" href="EOVTasks-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVTasks/EOVTasks_poster.jpg" alt="EOV Tasks" loading="lazy" data-only="en">
@@ -1480,7 +1486,7 @@ Free, MIT, open source. Maya 2019–2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="EOV_Speed_Retime-versions.html">
+      <a class="card" data-cat="windows maya anim" href="EOV_Speed_Retime-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Speed_Retime/EOV_Speed_Retime_poster.jpg" alt="EOV Speed Retime" loading="lazy" data-only="en">
@@ -1517,7 +1523,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="forcecommander-versions.html">
+      <a class="card" data-cat="windows anim prod" href="forcecommander-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/forcecommander/ForceCommander_poster.jpg" alt="ForceCommander" loading="lazy" data-only="en">
@@ -1546,7 +1552,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="EOVFileOrganizer-versions.html">
+      <a class="card" data-cat="windows muggle" href="EOVFileOrganizer-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVFileOrganizer/EOVFileOrganizer_poster.jpg" alt="EOV FileOrganizer" loading="lazy" data-only="en">
@@ -1575,7 +1581,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="EOVFitnessWeight-versions.html">
+      <a class="card" data-cat="windows muggle" href="EOVFitnessWeight-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVFitnessWeight/EOVFitnessWeight_poster.jpg" alt="EOV Fitness Weight" loading="lazy" data-only="en">
@@ -1604,7 +1610,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="HLT2-versions.html">
+      <a class="card" data-cat="windows prod" href="HLT2-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/HLT2/HLT2_poster.jpg" alt="High Level Tracker 2" loading="lazy" data-only="en">
@@ -1633,7 +1639,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="EOVContextSearcher-versions.html">
+      <a class="card" data-cat="windows muggle" href="EOVContextSearcher-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVContextSearcher/EOVContextSearcher_poster.jpg" alt="EOV Context Searcher" loading="lazy" data-only="en">
@@ -1662,7 +1668,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="PictCommander-versions.html">
+      <a class="card" data-cat="windows muggle" href="PictCommander-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/PictCommander/PictCommander_poster.jpg" alt="PictCommander" loading="lazy" data-only="en">
@@ -1691,7 +1697,7 @@ Free, MIT, open source. Maya 2019-2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="EOV_Selection_Display-versions.html">
+      <a class="card" data-cat="windows maya anim" href="EOV_Selection_Display-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Selection_Display/EOV_Selection_Display_poster.jpg" alt="EOV Selection Display" loading="lazy" data-only="en">
@@ -1728,7 +1734,7 @@ Free, MIT, open source. Maya 2019–2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="EOV_Selection_Sets-versions.html">
+      <a class="card" data-cat="windows maya anim" href="EOV_Selection_Sets-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Selection_Sets/EOV_Selection_Sets_poster.jpg" alt="EOV Selection Sets" loading="lazy" data-only="en">
@@ -1765,7 +1771,7 @@ Free, MIT, open source. Maya 2019–2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="EOVTimeZoneSwitcher-versions.html">
+      <a class="card" data-cat="windows muggle" href="EOVTimeZoneSwitcher-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVTimeZoneSwitcher/EOVTimeZoneSwitcher_poster.jpg" alt="EOV TimeZone Switcher" loading="lazy" data-only="en">
@@ -1794,7 +1800,7 @@ Free, MIT, open source. Maya 2019–2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="tg_downloader-versions.html">
+      <a class="card" data-cat="windows muggle" href="tg_downloader-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/tg_downloader/TelegramMediaDownloader_poster.jpg" alt="Telegram Media Downloader" loading="lazy" data-only="en">
@@ -1823,7 +1829,7 @@ Free, MIT, open source. Maya 2019–2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="EOVSoundPanel-versions.html">
+      <a class="card" data-cat="windows muggle" href="EOVSoundPanel-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVSoundPanel/EOVSoundPanel_poster.jpg" alt="EOV Sound Panel" loading="lazy" data-only="en">
@@ -1852,7 +1858,7 @@ Free, MIT, open source. Maya 2019–2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="IconSaver-versions.html">
+      <a class="card" data-cat="windows muggle" href="IconSaver-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/IconSaver/IconSaver_poster.jpg" alt="IconSaver" loading="lazy">
@@ -1879,7 +1885,7 @@ Free, MIT, open source. Maya 2019–2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="MP_Rollout_Shelf-versions.html">
+      <a class="card" data-cat="windows maya anim" href="MP_Rollout_Shelf-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/MP_Rollout_Shelf/MP_Rollout_Shelf_poster.jpg" alt="MP Rollout Shelf" loading="lazy">
@@ -1914,7 +1920,7 @@ Free, MIT, open source. Maya 2019–2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="Wavebar_Phonogramm-versions.html">
+      <a class="card" data-cat="windows maya anim" href="Wavebar_Phonogramm-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/Wavebar-Phonogramm/Wavebar-Phonogramm_poster_1_recording.jpg" alt="Wavebar-Phonogramm" loading="lazy">
@@ -1949,7 +1955,7 @@ Free, MIT, open source. Maya 2019–2026.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="animation_loader_limited-versions.html">
+      <a class="card" data-cat="windows maya anim" href="animation_loader_limited-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/AnimLdrLim/animloader_lim_pstr.jpg" alt="Animation Loader Limited" loading="lazy">
@@ -1984,7 +1990,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="Hotkey_Navigator-versions.html">
+      <a class="card" data-cat="windows muggle" href="Hotkey_Navigator-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/Hotkey_Navigator/Hotkey_Navigator_poster.jpg" alt="Hotkey Navigator" loading="lazy">
@@ -2011,7 +2017,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="BackDrop-versions.html">
+      <a class="card" data-cat="windows muggle" href="BackDrop-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/BackDrop/Poster_BackDrop.jpg" alt="BackDrop" loading="lazy">
@@ -2038,7 +2044,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="Scene_Manager-versions.html">
+      <a class="card" data-cat="windows maya anim" href="Scene_Manager-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/Scene_Manager/Scene_Manager_pst.jpg" alt="Scene_Manager" loading="lazy">
@@ -2067,7 +2073,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="MayaMerge-versions.html">
+      <a class="card" data-cat="windows maya anim" href="MayaMerge-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/MayaMerge/MayaMerge_en1.jpg" alt="MayaMerge" loading="lazy">
@@ -2096,7 +2102,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="FuryNotes-versions.html">
+      <a class="card" data-cat="windows muggle" href="FuryNotes-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/FN/FuryNotes_v1.5.0_poster.jpg" alt="FuryNotes" loading="lazy" data-only="en">
@@ -2125,7 +2131,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="quick_text_drop-versions.html">
+      <a class="card" data-cat="windows muggle" href="quick_text_drop-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/QTD/qtd_poster2.jpg" alt="Quick Text Drop" loading="lazy">
@@ -2152,7 +2158,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="maya_comp_grids-versions.html">
+      <a class="card" data-cat="windows maya anim" href="maya_comp_grids-versions.html">
         <div class="card-preview">
           
           <img src="https://eu-melnikov.github.io/files/maya_comp_grids.jpg" alt="Maya Compositoon Grids" loading="lazy">
@@ -2181,7 +2187,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows macos maya" href="frames_commander-versions.html">
+      <a class="card" data-cat="windows macos maya anim" href="frames_commander-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/fcmd/fc_poster_v124_mac.jpg" alt="Frames Commander" loading="lazy" data-only="en">
@@ -2214,7 +2220,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="roadmapper-versions.html">
+      <a class="card" data-cat="windows prod" href="roadmapper-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/RoadMapper/RoadMapper_poster.jpg" alt="RoadMapper" loading="lazy" data-only="en">
@@ -2243,7 +2249,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="year_sprint-versions.html">
+      <a class="card" data-cat="windows muggle" href="year_sprint-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/YearSprint/YearSprint_pict.jpg" alt="Year Sprint" loading="lazy">
@@ -2270,7 +2276,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="camera_shake_tool-versions.html">
+      <a class="card" data-cat="windows maya anim" href="camera_shake_tool-versions.html">
         <div class="card-preview">
           
           <img src="https://eu-melnikov.github.io/files/camera_shake_tool_poster.jpg" alt="Сamera Shake Tool" loading="lazy">
@@ -2299,7 +2305,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="FreeMotionTrail-versions.html">
+      <a class="card" data-cat="windows maya anim" href="FreeMotionTrail-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/fmt/FreeMotionTrail_poster2.jpg" alt="Free Motion Trail" loading="lazy" data-only="en">
@@ -2330,7 +2336,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="eu_anim_curve_tools-versions.html">
+      <a class="card" data-cat="windows maya anim" href="eu_anim_curve_tools-versions.html">
         <div class="card-preview">
           
           <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/eu_curve/eu_anim_curve_tools_poster.jpg" alt="EU Anim Curve Tools" loading="lazy">
@@ -2359,7 +2365,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="maya" href="maya_batch_converter-versions.html">
+      <a class="card" data-cat="maya anim" href="maya_batch_converter-versions.html">
         <div class="card-preview">
           
           <img src="https://eu-melnikov.github.io/files/maya_batchconv.jpg" alt="Maya Batch Converter" loading="lazy">
@@ -2386,7 +2392,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="flbs-versions.html">
+      <a class="card" data-cat="windows anim prod" href="flbs-versions.html">
         <div class="card-preview">
           
           <img src="https://eu-melnikov.github.io/files/flbs.jpg" alt="Feedback Like A Boss" loading="lazy">
@@ -2413,7 +2419,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows macos" href="psi-versions.html">
+      <a class="card" data-cat="windows macos muggle" href="psi-versions.html">
         <div class="card-preview">
           
           <img src="https://eu-melnikov.github.io/files/psi_app.jpg" alt="PSI — Pict Snap Index" loading="lazy">
@@ -2442,7 +2448,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="sortmatic5000-versions.html">
+      <a class="card" data-cat="windows anim muggle" href="sortmatic5000-versions.html">
         <div class="card-preview">
           
           <img src="https://eu-melnikov.github.io/files/sort_matic_5000.jpg" alt="SortMatic5000" loading="lazy">
@@ -2469,7 +2475,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows" href="foldertree_collector-versions.html">
+      <a class="card" data-cat="windows muggle" href="foldertree_collector-versions.html">
         <div class="card-preview">
           
           <img src="https://eu-melnikov.github.io/files/tree_collect.jpg" alt="FolderTree Collector" loading="lazy">
@@ -2496,7 +2502,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="swap_animation-versions.html">
+      <a class="card" data-cat="windows maya anim" href="swap_animation-versions.html">
         <div class="card-preview">
           
           <img src="https://eu-melnikov.github.io/files/swap_anim.jpg" alt="Swap Animation" loading="lazy">
@@ -2525,7 +2531,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="scene_review_tool-versions.html">
+      <a class="card" data-cat="windows maya anim" href="scene_review_tool-versions.html">
         <div class="card-preview">
           
           <img src="https://eu-melnikov.github.io/files/scene_review_tool.jpg" alt="Scene Review Tool" loading="lazy">
@@ -2554,7 +2560,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="quick_save_to_temp-versions.html">
+      <a class="card" data-cat="windows maya anim" href="quick_save_to_temp-versions.html">
         <div class="card-preview">
           
           <img src="https://eu-melnikov.github.io/files/quick_save.jpg" alt="Quick Save to Temp" loading="lazy">
@@ -2583,7 +2589,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="maya_persp_camera_history-versions.html">
+      <a class="card" data-cat="windows maya anim" href="maya_persp_camera_history-versions.html">
         <div class="card-preview">
           
           <img src="https://eu-melnikov.github.io/files/persp_cam_hyst.jpg" alt="Maya Persp Camera History" loading="lazy">
@@ -2612,7 +2618,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
 
       
       
-      <a class="card" data-cat="windows maya" href="boneanim_combo-versions.html">
+      <a class="card" data-cat="windows maya anim" href="boneanim_combo-versions.html">
         <div class="card-preview">
           
           <img src="https://eu-melnikov.github.io/files/boneanim_combo1.jpg" alt="BoneAnim Combo" loading="lazy">
