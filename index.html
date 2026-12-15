@@ -624,7 +624,11 @@
     color: var(--accent);
   }
   /* черта между платформами и «кому» */
-  .filter-sep { width: 1px; align-self: stretch; margin: 4px 6px; background: var(--border); }
+  .filter-sep { width: 1px; align-self: stretch; margin: 4px 6px; background: rgba(251,191,36,.25); }
+  /* кнопки «кому» — янтарные, как бейджи ТОП, чтобы отличались от платформ */
+  .filter-btn.aud { color: rgba(251,191,36,.85); border-color: rgba(251,191,36,.35); background: rgba(251,191,36,.04); }
+  .filter-btn.aud:hover { color: #fde68a; border-color: rgba(251,191,36,.65); }
+  .filter-btn.aud.active { color: #fbbf24; background: rgba(251,191,36,.14); border-color: rgba(251,191,36,.7); box-shadow: 0 0 14px rgba(251,191,36,.18); }
   .card[data-cat] { transition: opacity .2s, transform .2s; }
   .card.hidden { display: none; }
 
@@ -1018,9 +1022,9 @@
         <button class="filter-btn" data-filter="macos"><span data-en="macOS" data-ru="macOS">macOS</span></button>
         <button class="filter-btn" data-filter="maya"><span data-en="MAYA SCRIPTS" data-ru="СКРИПТЫ MAYA">MAYA SCRIPTS</span></button>
         <span class="filter-sep" aria-hidden="true"></span>
-        <button class="filter-btn" data-filter="anim"><span data-en="FOR ANIMATORS" data-ru="АНИМАТОРАМ">FOR ANIMATORS</span></button>
-        <button class="filter-btn" data-filter="prod"><span data-en="FOR PRODUCERS" data-ru="ПРОДЮСЕРАМ">FOR PRODUCERS</span></button>
-        <button class="filter-btn" data-filter="muggle"><span data-en="FOR MUGGLES" data-ru="МАГГЛАМ">FOR MUGGLES</span></button>
+        <button class="filter-btn aud" data-filter="anim"><span data-en="FOR ANIMATORS" data-ru="АНИМАТОРАМ">FOR ANIMATORS</span></button>
+        <button class="filter-btn aud" data-filter="prod"><span data-en="FOR PRODUCERS" data-ru="ПРОДЮСЕРАМ">FOR PRODUCERS</span></button>
+        <button class="filter-btn aud" data-filter="muggle"><span data-en="FOR MUGGLES" data-ru="МАГГЛАМ">FOR MUGGLES</span></button>
         <span class="catalog-count" id="catalog-count" role="status" hidden><span data-en="Found:" data-ru="Найдено:">Found:</span> <span id="catalog-count-n"></span></span>
       </div>
       <div class="grid">
