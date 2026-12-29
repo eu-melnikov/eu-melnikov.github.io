@@ -456,10 +456,10 @@
   <!-- ── Hero ── -->
   <div class="hero">
     <div class="hero-meta">
-      <b>v3.9.0</b><em>·</em>Windows / Maya 2019+<em>·</em><i><span data-en="Free" data-ru="Бесплатно">Free</span></i><em>·</em>27.2 Mb
+      <b>v3.9.2</b><em>·</em>Windows / Maya 2019+<em>·</em><i><span data-en="Free" data-ru="Бесплатно">Free</span></i><em>·</em>27.1 Mb
     </div>
 
-    <h1><strong>eov animation tools <span class="h1-ver">v3.9.0</span></strong></h1>
+    <h1><strong>eov animation tools <span class="h1-ver">v3.9.2</span></strong></h1>
 
     
     <p class="tagline"><span data-en="an animator's panel for Maya: key sliders, Shift Keys, motion trail, scene retime" data-ru="панель аниматора для Maya: слайдеры ключей, Shift Keys, траектория, ретайм сцены">an animator's panel for Maya: key sliders, Shift Keys, motion trail, scene retime</span></p>
@@ -481,7 +481,7 @@
       </a>
       
       
-      <span class="actions-note"><span data-en="updated" data-ru="обновлено">updated</span> 2026-12-09</span>
+      <span class="actions-note"><span data-en="updated" data-ru="обновлено">updated</span> 2026-12-29</span>
       
     </div>
   </div>
@@ -842,7 +842,7 @@
   <div class="section">
     <h2><span data-en="// Specs" data-ru="// Характеристики">// Specs</span></h2>
     <div class="specs">
-      <div class="spec-row"><div class="spec-key"><span data-en="Version" data-ru="Версия">Version</span></div><div class="spec-val"><span>3.9.0</span></div></div>
+      <div class="spec-row"><div class="spec-key"><span data-en="Version" data-ru="Версия">Version</span></div><div class="spec-val"><span>3.9.2</span></div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Platform" data-ru="Платформа">Platform</span></div><div class="spec-val">Autodesk Maya 2019–2026</div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Price" data-ru="Цена">Price</span></div><div class="spec-val"><span>Free (MIT)</span></div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Interface" data-ru="Язык интерфейса">Interface</span></div><div class="spec-val">EN</div></div>
@@ -868,9 +868,37 @@
       
       <div class="ver-row latest">
         <div class="ver-head">
+          <span class="ver-num">3.9.2</span>
+          <span class="ver-date">2026-12-29</span>
+          <span class="ver-tag"><span data-en="LATEST" data-ru="АКТУАЛЬНАЯ">LATEST</span></span>
+          
+          <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.9.2.zip" download>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
+            27.1 Mb
+          </a>
+          
+        </div>
+        
+        <div class="ver-what prose clampable" data-en="&lt;p&gt;What changed since 3.9.0.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Selection sets no longer disappear when you open another scene.&lt;/strong&gt; The sets now live in your Maya user folder (Documents\maya\eov_selection_sets), not only inside the scene, so the same characters in the next scene keep the same buttons. A scene that has sets of its own (an older scene or one from a colleague) adds them at the end of the panel and says how many: sets you already have are not repeated, and sets you deleted from the panel don't come back. The scene still gets a copy, so Ctrl+Z works and the sets travel with the file.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Export and Import of sets have their own folder.&lt;/strong&gt; They open in Documents\maya\eov_selection_sets\saved_sets, then in the last folder you used, not in the scene folder. A new item, Open Saved Sets Folder, opens it in Explorer.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Speed Retime sees the same sets&lt;/strong&gt; as the Sets panel, in any scene.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The shelf button goes on the shared shelf eov_shelf,&lt;/strong&gt; where my other Maya tools put theirs (the shelf is created if missing). If the panel button is already on some shelf, a second one is not added. Set &amp;gt; Add to Shelf still puts it on the shelf you have open.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The panel sets itself up however it was installed.&lt;/strong&gt; Not only after the drag-and-drop installer: the first time each Maya version starts, the shelf button appears and the panel opens docked above the time slider. A button you removed by hand stays removed.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fixed: errors at Maya start after an uninstall.&lt;/strong&gt; If Maya was closed during the uninstall, the next start no longer complains about the missing shelf or the empty panel.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;How to update: drop EOV_Animation_Tools_drag_into_Maya.py from the new archive into Maya, press Update and restart Maya. Your settings, hotkeys and selection sets are not touched.&lt;/p&gt;" data-ru="&lt;p&gt;Что изменилось после 3.9.0.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Сеты выделения больше не пропадают при открытии другой сцены.&lt;/strong&gt; Теперь они хранятся в папке Maya пользователя (Documents\maya\eov_selection_sets), а не только внутри сцены: те же персонажи в следующей сцене - те же кнопки. Если в сцене сохранены свои сеты (старая сцена или сцена коллеги), панель добавит их в конец и напишет, сколько: сеты, которые уже есть, не повторяются, а удалённые вами с панели не возвращаются. Копия в сцене остаётся: работает Ctrl+Z, и сеты уходят вместе с файлом.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;У Export и Import сетов своя папка.&lt;/strong&gt; Они открываются в Documents\maya\eov_selection_sets\saved_sets, дальше - в последней папке, куда вы ходили, а не в папке сцены. Новый пункт Open Saved Sets Folder открывает её в Проводнике.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Speed Retime видит те же сеты,&lt;/strong&gt; что и панель Sets, в любой сцене.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Кнопка встаёт на общую полку eov_shelf,&lt;/strong&gt; куда ставят свои кнопки и другие мои тулы для Maya (полки нет - она появится). Если кнопка панели уже стоит на какой-то полке, вторая не добавится. Set &amp;gt; Add to Shelf, как и раньше, ставит кнопку на открытую полку.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Панель встаёт сама, как бы её ни поставили.&lt;/strong&gt; Не только после установщика перетаскиванием: при первом запуске каждой версии Maya появляются кнопка на полке и панель, пристыкованная над таймлайном. Снятая руками кнопка не возвращается.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Исправлено: ошибки на старте Maya после удаления.&lt;/strong&gt; Если при удалении Maya была закрыта, на следующем запуске она больше не ругается на пропавшую полку и пустую панель.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Как обновиться: перетащите EOV_Animation_Tools_drag_into_Maya.py из нового архива в Maya, нажмите Update и перезапустите Maya. Настройки, горячие клавиши и сеты выделения не трогаются.&lt;/p&gt;"><p>What changed since 3.9.0.</p>
+<ul><li><strong>Selection sets no longer disappear when you open another scene.</strong> The sets now live in your Maya user folder (Documents\maya\eov_selection_sets), not only inside the scene, so the same characters in the next scene keep the same buttons. A scene that has sets of its own (an older scene or one from a colleague) adds them at the end of the panel and says how many: sets you already have are not repeated, and sets you deleted from the panel don't come back. The scene still gets a copy, so Ctrl+Z works and the sets travel with the file.</li><li><strong>Export and Import of sets have their own folder.</strong> They open in Documents\maya\eov_selection_sets\saved_sets, then in the last folder you used, not in the scene folder. A new item, Open Saved Sets Folder, opens it in Explorer.</li><li><strong>Speed Retime sees the same sets</strong> as the Sets panel, in any scene.</li><li><strong>The shelf button goes on the shared shelf eov_shelf,</strong> where my other Maya tools put theirs (the shelf is created if missing). If the panel button is already on some shelf, a second one is not added. Set &gt; Add to Shelf still puts it on the shelf you have open.</li><li><strong>The panel sets itself up however it was installed.</strong> Not only after the drag-and-drop installer: the first time each Maya version starts, the shelf button appears and the panel opens docked above the time slider. A button you removed by hand stays removed.</li><li><strong>Fixed: errors at Maya start after an uninstall.</strong> If Maya was closed during the uninstall, the next start no longer complains about the missing shelf or the empty panel.</li></ul>
+<p>How to update: drop EOV_Animation_Tools_drag_into_Maya.py from the new archive into Maya, press Update and restart Maya. Your settings, hotkeys and selection sets are not touched.</p></div>
+        <button class="prose-more" type="button" onclick="toggleProse(this)" hidden>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg>
+          <span class="on-closed"><span data-en="Read more" data-ru="Развернуть">Read more</span></span>
+          <span class="on-open"><span data-en="Show less" data-ru="Свернуть">Show less</span></span>
+        </button>
+        
+      </div>
+      
+      <div class="ver-row">
+        <div class="ver-head">
           <span class="ver-num">3.9.0</span>
           <span class="ver-date">2026-12-09</span>
-          <span class="ver-tag"><span data-en="LATEST" data-ru="АКТУАЛЬНАЯ">LATEST</span></span>
+          
           
           <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools-3.9.0.zip" download>
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
@@ -981,7 +1009,7 @@
         
       </div>
       
-      <div class="ver-row">
+      <div class="ver-row is-old">
         <div class="ver-head">
           <span class="ver-num">3.7.2</span>
           <span class="ver-date">2026-12-07</span>
@@ -1162,7 +1190,7 @@
     
     <button class="ver-toggle" onclick="toggleVersions(this)">
       <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg>
-      <span class="on-closed"><span data-en="Show older versions" data-ru="Показать старые версии">Show older versions</span> (5)</span>
+      <span class="on-closed"><span data-en="Show older versions" data-ru="Показать старые версии">Show older versions</span> (6)</span>
       <span class="on-open"><span data-en="Hide older versions" data-ru="Скрыть старые версии">Hide older versions</span></span>
     </button>
     
@@ -1180,7 +1208,7 @@
 <footer>
   <div class="wrap">
     <span><a href="index.html">e.melnikov.dev</a> <span data-en="— free software, no catch" data-ru="— бесплатные программы, без подвоха">— free software, no catch</span></span>
-    <span>eov animation tools v3.9.0 · 2026-12-09</span>
+    <span>eov animation tools v3.9.2 · 2026-12-29</span>
   </div>
 </footer>
 
