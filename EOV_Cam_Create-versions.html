@@ -456,10 +456,10 @@
   <!-- ── Hero ── -->
   <div class="hero">
     <div class="hero-meta">
-      <b>v0.3.0</b><em>·</em>Windows / Maya 2019+<em>·</em><i><span data-en="Free" data-ru="Бесплатно">Free</span></i><em>·</em>1.1 Mb
+      <b>v0.3.1</b><em>·</em>Windows / Maya 2019+<em>·</em><i><span data-en="Free" data-ru="Бесплатно">Free</span></i><em>·</em>1.1 Mb
     </div>
 
-    <h1><strong>EOV Cam Create <span class="h1-ver">v0.3.0</span></strong></h1>
+    <h1><strong>EOV Cam Create <span class="h1-ver">v0.3.1</span></strong></h1>
 
     
     <p class="tagline"><span data-en="A Maya camera from the current view: preset, gates, safe frames and mouse aiming" data-ru="камера Maya из текущего вида: пресет, рамки, safe-рамки и наводка мышью">A Maya camera from the current view: preset, gates, safe frames and mouse aiming</span></p>
@@ -481,7 +481,7 @@
       </a>
       
       
-      <span class="actions-note"><span data-en="updated" data-ru="обновлено">updated</span> 2026-11-08</span>
+      <span class="actions-note"><span data-en="updated" data-ru="обновлено">updated</span> 2026-12-29</span>
       
     </div>
   </div>
@@ -635,7 +635,7 @@
   <div class="section">
     <h2><span data-en="// Specs" data-ru="// Характеристики">// Specs</span></h2>
     <div class="specs">
-      <div class="spec-row"><div class="spec-key"><span data-en="Version" data-ru="Версия">Version</span></div><div class="spec-val"><span>0.3.0</span></div></div>
+      <div class="spec-row"><div class="spec-key"><span data-en="Version" data-ru="Версия">Version</span></div><div class="spec-val"><span>0.3.1</span></div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Platform" data-ru="Платформа">Platform</span></div><div class="spec-val">Autodesk Maya 2019–2026</div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Price" data-ru="Цена">Price</span></div><div class="spec-val"><span>Free (MIT)</span></div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Interface" data-ru="Язык интерфейса">Interface</span></div><div class="spec-val">EN labels; hints and manual EN / RU</div></div>
@@ -661,9 +661,37 @@
       
       <div class="ver-row latest">
         <div class="ver-head">
+          <span class="ver-num">0.3.1</span>
+          <span class="ver-date">2026-12-29</span>
+          <span class="ver-tag"><span data-en="LATEST" data-ru="АКТУАЛЬНАЯ">LATEST</span></span>
+          
+          <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Cam_Create/EOV_Cam_Create-0.3.1.zip" download>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
+            1.1 Mb
+          </a>
+          
+        </div>
+        
+        <div class="ver-what prose clampable" data-en="&lt;p&gt;What changed since 0.3.0.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;The shelf button goes on the shared shelf eov_shelf,&lt;/strong&gt; where my other Maya tools put theirs (the shelf is created if missing). If the button is already on some shelf, a second one is not added.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;No &quot;Untrusted Plugin Loading&quot; window in Maya 2022 and newer.&lt;/strong&gt; The camera rays plug-in now loads from a folder Maya trusts. Right after a drag-and-drop install the rays come after a restart of Maya; everything else works at once.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fixed: an error at Maya start after an uninstall.&lt;/strong&gt; If Maya was closed during the uninstall, the next start no longer says &quot;Object 'eov_shelf' not found&quot;. An empty eov_shelf goes away together with the button.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;How to update: drop EOV_Cam_Create_drag_into_Maya.py from the new archive into Maya and press Update. In Maya 2022 and newer, restart Maya for the new rays plug-in. Your presets are not touched.&lt;/p&gt;" data-ru="&lt;p&gt;Что изменилось после 0.3.0.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Кнопка встаёт на общую полку eov_shelf,&lt;/strong&gt; куда ставят свои кнопки и другие мои тулы для Maya (полки нет — она появится). Если кнопка уже стоит на какой-то полке, вторая не добавится.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Нет окна «Untrusted Plugin Loading» в Maya 2022 и новее.&lt;/strong&gt; Плагин лучей камеры теперь грузится из папки, которой Maya доверяет. Сразу после установки перетаскиванием лучи появятся после перезапуска Maya, всё остальное работает сразу.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Исправлено: ошибка на старте Maya после удаления.&lt;/strong&gt; Если при удалении Maya была закрыта, на следующем запуске она больше не пишет «Object 'eov_shelf' not found». Опустевшая полка eov_shelf уходит вместе с кнопкой.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Как обновиться: перетащите EOV_Cam_Create_drag_into_Maya.py из нового архива в Maya и нажмите Update. В Maya 2022 и новее перезапустите Maya, чтобы заработал новый плагин лучей. Пресеты не трогаются.&lt;/p&gt;"><p>What changed since 0.3.0.</p>
+<ul><li><strong>The shelf button goes on the shared shelf eov_shelf,</strong> where my other Maya tools put theirs (the shelf is created if missing). If the button is already on some shelf, a second one is not added.</li><li><strong>No "Untrusted Plugin Loading" window in Maya 2022 and newer.</strong> The camera rays plug-in now loads from a folder Maya trusts. Right after a drag-and-drop install the rays come after a restart of Maya; everything else works at once.</li><li><strong>Fixed: an error at Maya start after an uninstall.</strong> If Maya was closed during the uninstall, the next start no longer says "Object 'eov_shelf' not found". An empty eov_shelf goes away together with the button.</li></ul>
+<p>How to update: drop EOV_Cam_Create_drag_into_Maya.py from the new archive into Maya and press Update. In Maya 2022 and newer, restart Maya for the new rays plug-in. Your presets are not touched.</p></div>
+        <button class="prose-more" type="button" onclick="toggleProse(this)" hidden>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg>
+          <span class="on-closed"><span data-en="Read more" data-ru="Развернуть">Read more</span></span>
+          <span class="on-open"><span data-en="Show less" data-ru="Свернуть">Show less</span></span>
+        </button>
+        
+      </div>
+      
+      <div class="ver-row">
+        <div class="ver-head">
           <span class="ver-num">0.3.0</span>
           <span class="ver-date">2026-11-08</span>
-          <span class="ver-tag"><span data-en="LATEST" data-ru="АКТУАЛЬНАЯ">LATEST</span></span>
+          
           
           <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Cam_Create/EOV_Cam_Create-0.3.0.zip" download>
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
@@ -697,7 +725,7 @@
 <footer>
   <div class="wrap">
     <span><a href="index.html">e.melnikov.dev</a> <span data-en="— free software, no catch" data-ru="— бесплатные программы, без подвоха">— free software, no catch</span></span>
-    <span>EOV Cam Create v0.3.0 · 2026-11-08</span>
+    <span>EOV Cam Create v0.3.1 · 2026-12-29</span>
   </div>
 </footer>
 
