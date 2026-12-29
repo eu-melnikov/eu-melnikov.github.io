@@ -456,10 +456,10 @@
   <!-- ── Hero ── -->
   <div class="hero">
     <div class="hero-meta">
-      <b>v0.1.0</b><em>·</em>Windows / Maya 2019+<em>·</em><i><span data-en="Free" data-ru="Бесплатно">Free</span></i><em>·</em>0.45 Mb
+      <b>v0.2.0</b><em>·</em>Windows / Maya 2019+<em>·</em><i><span data-en="Free" data-ru="Бесплатно">Free</span></i><em>·</em>0.5 Mb
     </div>
 
-    <h1><strong>EOV Joint Size <span class="h1-ver">v0.1.0</span></strong></h1>
+    <h1><strong>EOV Joint Size <span class="h1-ver">v0.2.0</span></strong></h1>
 
     
     <p class="tagline"><span data-en="joint size in Maya in one click: whole skeleton, locked radii, driven joints x2" data-ru="размер джойнтов Maya в один клик: весь скелет, закрытые радиусы, зависимые x2">joint size in Maya in one click: whole skeleton, locked radii, driven joints x2</span></p>
@@ -481,7 +481,7 @@
       </a>
       
       
-      <span class="actions-note"><span data-en="updated" data-ru="обновлено">updated</span> 2026-10-29</span>
+      <span class="actions-note"><span data-en="updated" data-ru="обновлено">updated</span> 2026-12-29</span>
       
     </div>
   </div>
@@ -524,10 +524,12 @@
 &lt;p&gt;The &lt;strong&gt;Highlight driven&lt;/strong&gt; checkbox doubles the radius of joints the rig moves: constraints, IK, driven keys, math nodes, expressions, pairBlend, a matrix in offsetParentMatrix. Plain keys, animation layers and character sets do not count. The difference holds on every click and drag, and &lt;strong&gt;Select driven joints&lt;/strong&gt; selects them for a closer look in the Outliner.&lt;/p&gt;
 &lt;h3&gt;Locked radii and undo&lt;/h3&gt;
 &lt;p&gt;A locked radius is unlocked, set and locked back, references included, where Maya itself won't lift the lock. Every click and every slider drag is one Ctrl+Z, and the whole skeleton comes back at once. The footer of the window sums it up: how many joints changed, how many were locked, how many were skipped.&lt;/p&gt;
+&lt;h3&gt;Window size&lt;/h3&gt;
+&lt;p&gt;&quot;?&quot; -&amp;gt; &lt;strong&gt;Interface Size&lt;/strong&gt;: Auto (as Maya) or 100-200 %. Handy on a laptop with display scaling at 125-150 % when the window comes out too small or too big. The window is rebuilt at the new size right away, and the choice is remembered.&lt;/p&gt;
 &lt;h3&gt;What it does not do&lt;/h3&gt;
 &lt;p&gt;It does not touch the animation, joint orient or the rig - only the Radius attribute. It skips a keyed radius or one with an incoming connection: Maya would put its value back anyway, and the footer counts them. It does not recolour joints - the colour would stay in the rig. It does not change Maya's global joint size (Display - Animation - Joint Size), only the radii.&lt;/p&gt;
 &lt;h3&gt;At a glance&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Autodesk Maya 2019-2026, Windows&lt;/li&gt;&lt;li&gt;free, MIT license, open source&lt;/li&gt;&lt;li&gt;install: drag one file into the Maya window, once for every version&lt;/li&gt;&lt;li&gt;0.45 MB archive&lt;/li&gt;&lt;li&gt;interface in English, manual in English and Russian&lt;/li&gt;&lt;/ul&gt;" data-ru="&lt;p&gt;EOV Joint Size - бесплатный инструмент для Maya, который задаёт размер джойнтов одним кликом. Выделили любой джойнт персонажа, нажали кнопку с числом - и весь скелет перестаёт закрывать модель. Меняется только то, как джойнты нарисованы во вьюпорте: анимация и риг остаются как были.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Autodesk Maya 2019-2026, Windows&lt;/li&gt;&lt;li&gt;free, MIT license, open source&lt;/li&gt;&lt;li&gt;install: drag one file into the Maya window, once for every version; the button goes on the shared shelf eov_shelf&lt;/li&gt;&lt;li&gt;0.5 MB archive&lt;/li&gt;&lt;li&gt;interface in English, manual in English and Russian&lt;/li&gt;&lt;/ul&gt;" data-ru="&lt;p&gt;EOV Joint Size - бесплатный инструмент для Maya, который задаёт размер джойнтов одним кликом. Выделили любой джойнт персонажа, нажали кнопку с числом - и весь скелет перестаёт закрывать модель. Меняется только то, как джойнты нарисованы во вьюпорте: анимация и риг остаются как были.&lt;/p&gt;
 &lt;p&gt;Открыть чужой риг и не увидеть персонажа за сферами джойнтов - обычное дело. Сцены приходят в разных единицах, риги собирают разные люди, и радиус, удобный в одном файле, в другом превращает кисть в клубок шаров. Поправить руками - выделить иерархию, разлочить радиусы, вбить число, залочить обратно - долго, а в референсе Maya и вовсе не даёт снять замок.&lt;/p&gt;
 &lt;h3&gt;Один клик - весь скелет&lt;/h3&gt;
 &lt;p&gt;Выделите что угодно в скелете: корень, кисть, палец. Инструмент сам поднимается к верхнему джойнту и меняет весь скелет до кончиков пальцев - группы между джойнтами, как в риге, ему не мешают. Выделена группа или меш - меняются джойнты внутри. Ничего не выделено - все джойнты сцены.&lt;/p&gt;
@@ -541,10 +543,12 @@
 &lt;p&gt;Галочка &lt;strong&gt;Highlight driven&lt;/strong&gt; делает вдвое крупнее кости, которые двигает риг: констрейнты, IK, driven keys, узлы математики, expression, pairBlend, матрица в offsetParentMatrix. Обычные ключи, слои и character set зависимостью не считаются. Разница держится на каждом клике и протяжке, а пункт &lt;strong&gt;Select driven joints&lt;/strong&gt; выделяет такие кости, чтобы разглядеть их в Outliner.&lt;/p&gt;
 &lt;h3&gt;Закрытые радиусы и отмена&lt;/h3&gt;
 &lt;p&gt;Закрытый радиус инструмент открывает, меняет и закрывает обратно - в том числе в референсе, где Maya сама замок снять не даёт. Каждый клик и каждая протяжка слайдера - один шаг Ctrl+Z, весь скелет возвращается сразу. Итог - сколько изменено, сколько было закрыто, сколько пропущено - пишется в подвале окна.&lt;/p&gt;
+&lt;h3&gt;Размер окна&lt;/h3&gt;
+&lt;p&gt;&quot;?&quot; -&amp;gt; &lt;strong&gt;Interface Size&lt;/strong&gt;: Auto (как у Maya) или 100-200 %. Пригодится на ноутбуке с масштабом экрана 125-150 %, если окно вышло мелким или крупным. Окно сразу пересобирается в новом размере, выбор запоминается.&lt;/p&gt;
 &lt;h3&gt;Чего инструмент не делает&lt;/h3&gt;
 &lt;p&gt;Не меняет анимацию, ориентацию джойнтов и риг - только атрибут Radius. Не трогает радиусы на ключах или со входящей связью: Maya всё равно вернула бы их значение, такие джойнты пропускаются и считаются в подвале. Не меняет цвет джойнтов - он остался бы в риге. Не трогает общий размер джойнтов Maya (Display - Animation - Joint Size), только радиусы.&lt;/p&gt;
 &lt;h3&gt;Коротко&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Autodesk Maya 2019-2026, Windows&lt;/li&gt;&lt;li&gt;бесплатно, лицензия MIT, открытый код&lt;/li&gt;&lt;li&gt;установка: перетащить один файл в окно Maya, сразу для всех версий&lt;/li&gt;&lt;li&gt;архив 0.45 МБ&lt;/li&gt;&lt;li&gt;интерфейс на английском, справка на русском и английском&lt;/li&gt;&lt;/ul&gt;">
+&lt;ul&gt;&lt;li&gt;Autodesk Maya 2019-2026, Windows&lt;/li&gt;&lt;li&gt;бесплатно, лицензия MIT, открытый код&lt;/li&gt;&lt;li&gt;установка: перетащить один файл в окно Maya, сразу для всех версий; кнопка встаёт на общую полку eov_shelf&lt;/li&gt;&lt;li&gt;архив 0.5 МБ&lt;/li&gt;&lt;li&gt;интерфейс на английском, справка на русском и английском&lt;/li&gt;&lt;/ul&gt;">
       <p>EOV Joint Size is a free tool for Maya that sets the size of your joints in one click. Select any joint of the character, press a button with a number, and the skeleton stops hiding the model. Only the way joints are drawn in the viewport changes; the animation and the rig stay as they were.</p>
 <p>Opening someone else's rig and not seeing the character behind the joint spheres happens all the time. Scenes come in different units, rigs are built by different people, and a radius that is fine in one file turns a hand into a ball of spheres in another. Fixing it by hand - select the hierarchy, unlock the radii, type a number, lock them back - is slow, and in a reference Maya won't even let you unlock them.</p>
 <h3>One click, the whole skeleton</h3>
@@ -559,10 +563,12 @@
 <p>The <strong>Highlight driven</strong> checkbox doubles the radius of joints the rig moves: constraints, IK, driven keys, math nodes, expressions, pairBlend, a matrix in offsetParentMatrix. Plain keys, animation layers and character sets do not count. The difference holds on every click and drag, and <strong>Select driven joints</strong> selects them for a closer look in the Outliner.</p>
 <h3>Locked radii and undo</h3>
 <p>A locked radius is unlocked, set and locked back, references included, where Maya itself won't lift the lock. Every click and every slider drag is one Ctrl+Z, and the whole skeleton comes back at once. The footer of the window sums it up: how many joints changed, how many were locked, how many were skipped.</p>
+<h3>Window size</h3>
+<p>"?" -&gt; <strong>Interface Size</strong>: Auto (as Maya) or 100-200 %. Handy on a laptop with display scaling at 125-150 % when the window comes out too small or too big. The window is rebuilt at the new size right away, and the choice is remembered.</p>
 <h3>What it does not do</h3>
 <p>It does not touch the animation, joint orient or the rig - only the Radius attribute. It skips a keyed radius or one with an incoming connection: Maya would put its value back anyway, and the footer counts them. It does not recolour joints - the colour would stay in the rig. It does not change Maya's global joint size (Display - Animation - Joint Size), only the radii.</p>
 <h3>At a glance</h3>
-<ul><li>Autodesk Maya 2019-2026, Windows</li><li>free, MIT license, open source</li><li>install: drag one file into the Maya window, once for every version</li><li>0.45 MB archive</li><li>interface in English, manual in English and Russian</li></ul>
+<ul><li>Autodesk Maya 2019-2026, Windows</li><li>free, MIT license, open source</li><li>install: drag one file into the Maya window, once for every version; the button goes on the shared shelf eov_shelf</li><li>0.5 MB archive</li><li>interface in English, manual in English and Russian</li></ul>
     </div>
     
     <button class="prose-more" type="button" onclick="toggleProse(this)" hidden>
@@ -620,7 +626,7 @@
   <div class="section">
     <h2><span data-en="// Specs" data-ru="// Характеристики">// Specs</span></h2>
     <div class="specs">
-      <div class="spec-row"><div class="spec-key"><span data-en="Version" data-ru="Версия">Version</span></div><div class="spec-val"><span>0.1.0</span></div></div>
+      <div class="spec-row"><div class="spec-key"><span data-en="Version" data-ru="Версия">Version</span></div><div class="spec-val"><span>0.2.0</span></div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Platform" data-ru="Платформа">Platform</span></div><div class="spec-val">Autodesk Maya 2019–2026</div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Price" data-ru="Цена">Price</span></div><div class="spec-val"><span>Free (MIT)</span></div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Interface" data-ru="Язык интерфейса">Interface</span></div><div class="spec-val">EN</div></div>
@@ -646,9 +652,52 @@
       
       <div class="ver-row latest">
         <div class="ver-head">
+          <span class="ver-num">0.2.0</span>
+          <span class="ver-date">2026-12-29</span>
+          <span class="ver-tag"><span data-en="LATEST" data-ru="АКТУАЛЬНАЯ">LATEST</span></span>
+          
+          <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Joint_Size/EOV_Joint_Size-0.2.0.zip" download>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
+            0.5 Mb
+          </a>
+          
+        </div>
+        
+        <div class="ver-what prose clampable" data-en="&lt;p&gt;Window size and the shared shelf.&lt;/p&gt;
+&lt;h3&gt;Interface Size.&lt;/h3&gt;
+&lt;p&gt;The &quot;?&quot; menu has a new Interface Size item: Auto (as Maya) or 100-200 %. On a laptop with display scaling at 125-150 % the window no longer stays small. The window is rebuilt at the new size right away, and the choice is remembered. Inside eov animation tools the size is shared by the whole pack.&lt;/p&gt;
+&lt;h3&gt;The button goes on the shared shelf eov_shelf.&lt;/h3&gt;
+&lt;p&gt;The installer puts the EOV Joint Size button on eov_shelf, where my other Maya tools put theirs (the shelf is created if missing). The shelf tab you have open stays open, other shelves are not touched. If the tool's button is already on some shelf, a second one is not added. Other Maya versions get the button on eov_shelf the first time they start, however the tool was installed - by drag and drop or by a program manager.&lt;/p&gt;
+&lt;h3&gt;Uninstall.&lt;/h3&gt;
+&lt;p&gt;If nothing else is left on eov_shelf after an uninstall, the shelf goes too. After an uninstall with Maya closed, Maya does not complain at start about the missing shelf (&quot;Object 'eov_shelf' not found&quot;).&lt;/p&gt;
+&lt;p&gt;Checked in Maya 2019, 2022 and 2025. How to update: drag EOV_Joint_Size_drag_into_Maya.py from the new archive into Maya and press Update. The button values and the checkboxes are kept.&lt;/p&gt;" data-ru="&lt;p&gt;Размер окна и общая полка.&lt;/p&gt;
+&lt;h3&gt;Interface Size.&lt;/h3&gt;
+&lt;p&gt;В меню «?» появился пункт Interface Size: Auto (как у Maya) или 100-200 %. На ноутбуке с масштабом экрана 125-150 % окно больше не остаётся мелким. Окно сразу пересобирается в новом размере, выбор запоминается. Внутри eov animation tools размер общий для всего пакета.&lt;/p&gt;
+&lt;h3&gt;Кнопка на общей полке eov_shelf.&lt;/h3&gt;
+&lt;p&gt;Установщик ставит кнопку EOV Joint Size на полку eov_shelf, куда ставят свои кнопки и другие мои тулы для Maya (полки нет - она появится). Открытая у вас вкладка полок не меняется, чужие полки не трогаются. Если кнопка тула уже стоит на какой-то полке, вторая не добавится. Другие версии Maya получают кнопку на eov_shelf при первом запуске, как бы тул ни поставили - перетаскиванием или менеджером программ.&lt;/p&gt;
+&lt;h3&gt;Удаление.&lt;/h3&gt;
+&lt;p&gt;Если на eov_shelf после удаления больше ничего нет, полка уходит вместе с кнопкой. После удаления при закрытой Maya она не ругается на старте на пропавшую полку («Object 'eov_shelf' not found»).&lt;/p&gt;
+&lt;p&gt;Проверено в Maya 2019, 2022 и 2025. Как обновиться: перетащите EOV_Joint_Size_drag_into_Maya.py из нового архива в Maya и нажмите Update. Числа на кнопках и галочки не трогаются.&lt;/p&gt;"><p>Window size and the shared shelf.</p>
+<h3>Interface Size.</h3>
+<p>The "?" menu has a new Interface Size item: Auto (as Maya) or 100-200 %. On a laptop with display scaling at 125-150 % the window no longer stays small. The window is rebuilt at the new size right away, and the choice is remembered. Inside eov animation tools the size is shared by the whole pack.</p>
+<h3>The button goes on the shared shelf eov_shelf.</h3>
+<p>The installer puts the EOV Joint Size button on eov_shelf, where my other Maya tools put theirs (the shelf is created if missing). The shelf tab you have open stays open, other shelves are not touched. If the tool's button is already on some shelf, a second one is not added. Other Maya versions get the button on eov_shelf the first time they start, however the tool was installed - by drag and drop or by a program manager.</p>
+<h3>Uninstall.</h3>
+<p>If nothing else is left on eov_shelf after an uninstall, the shelf goes too. After an uninstall with Maya closed, Maya does not complain at start about the missing shelf ("Object 'eov_shelf' not found").</p>
+<p>Checked in Maya 2019, 2022 and 2025. How to update: drag EOV_Joint_Size_drag_into_Maya.py from the new archive into Maya and press Update. The button values and the checkboxes are kept.</p></div>
+        <button class="prose-more" type="button" onclick="toggleProse(this)" hidden>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg>
+          <span class="on-closed"><span data-en="Read more" data-ru="Развернуть">Read more</span></span>
+          <span class="on-open"><span data-en="Show less" data-ru="Свернуть">Show less</span></span>
+        </button>
+        
+      </div>
+      
+      <div class="ver-row">
+        <div class="ver-head">
           <span class="ver-num">0.1.0</span>
           <span class="ver-date">2026-10-29</span>
-          <span class="ver-tag"><span data-en="LATEST" data-ru="АКТУАЛЬНАЯ">LATEST</span></span>
+          
           
           <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Joint_Size/EOV_Joint_Size-0.1.0.zip" download>
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
@@ -691,7 +740,7 @@
 <footer>
   <div class="wrap">
     <span><a href="index.html">e.melnikov.dev</a> <span data-en="— free software, no catch" data-ru="— бесплатные программы, без подвоха">— free software, no catch</span></span>
-    <span>EOV Joint Size v0.1.0 · 2026-10-29</span>
+    <span>EOV Joint Size v0.2.0 · 2026-12-29</span>
   </div>
 </footer>
 
