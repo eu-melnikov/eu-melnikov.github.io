@@ -456,10 +456,10 @@
   <!-- ── Hero ── -->
   <div class="hero">
     <div class="hero-meta">
-      <b>v0.1.29</b><em>·</em>Windows / Maya 2019+<em>·</em><i><span data-en="Free" data-ru="Бесплатно">Free</span></i><em>·</em>1.7 Mb
+      <b>v0.1.38</b><em>·</em>Windows / Maya 2019+<em>·</em><i><span data-en="Free" data-ru="Бесплатно">Free</span></i><em>·</em>1.7 Mb
     </div>
 
-    <h1><strong>EOV Loco Speed <span class="h1-ver">v0.1.29</span></strong></h1>
+    <h1><strong>EOV Loco Speed <span class="h1-ver">v0.1.38</span></strong></h1>
 
     
     <p class="tagline"><span data-en="A new speed for a Maya walk or run cycle: longer or quicker steps, no foot sliding" data-ru="новая скорость цикла ходьбы и бега в Maya: шире или чаще шаг, без скольжения ступней">A new speed for a Maya walk or run cycle: longer or quicker steps, no foot sliding</span></p>
@@ -481,7 +481,7 @@
       </a>
       
       
-      <span class="actions-note"><span data-en="updated" data-ru="обновлено">updated</span> 2026-11-20</span>
+      <span class="actions-note"><span data-en="updated" data-ru="обновлено">updated</span> 2026-12-30</span>
       
     </div>
   </div>
@@ -513,6 +513,7 @@
     <div class="prose clampable" data-en="&lt;p&gt;EOV Loco Speed changes the speed of a walk, run or strafe cycle in Maya without the feet sliding on the floor. The stride gets longer or quicker, the pelvis drops as much as it has to, planted feet stay put and the cycle stays seamless. It does not replace your hand work - it gives you a clean base for it, in two clicks.&lt;/p&gt;
 &lt;h3&gt;Three clicks&lt;/h3&gt;
 &lt;p&gt;Select any control or joint of the character and press &lt;strong&gt;Detect from selection&lt;/strong&gt;: the tool finds the pelvis, feet and arm controls and reads the cycle from the playback range. Type a new speed and press &lt;strong&gt;Apply as a copy&lt;/strong&gt;. That is it.&lt;/p&gt;
+&lt;p&gt;The window is compact: the character on top, then the target and the before → after summary. Cycle length, the step slider and the checkboxes fold into one &lt;strong&gt;More&lt;/strong&gt; line, and anything there that differs from the defaults shows in that line in amber.&lt;/p&gt;
 &lt;h3&gt;The target, your way&lt;/h3&gt;
 &lt;p&gt;Set the speed in km/h, in cm/s — the number your engine has (Unreal's Max Walk Speed: 90, 250) — in metres per cycle or as a percent of the source. The cycle goes at 90, you need 120 — type 120 or drag the slider, no math. The &lt;strong&gt;Longer steps ↔ Faster steps&lt;/strong&gt; slider decides how to get there: wider steps at the same tempo, the same step more often, or half and half, the way a real person speeds up. Need a cycle of exactly 30 frames for the engine? &lt;strong&gt;Cycle frames&lt;/strong&gt; sets the length by hand, &lt;strong&gt;Whole frames&lt;/strong&gt; rounds it to whole frames.&lt;/p&gt;
 &lt;h3&gt;See it before Apply&lt;/h3&gt;
@@ -521,6 +522,8 @@
 &lt;p&gt;The tool knows what this character can do without changing the gait: how far the legs reach and which tempo still reads as the same walk. Near the limit the line turns yellow, past it red, and the reason is spelled out. An exaggerated stride can still be applied - sometimes that is exactly the point.&lt;/p&gt;
 &lt;h3&gt;Rigs and mocap&lt;/h3&gt;
 &lt;p&gt;It works on a rig (IK leg controls) and on a bare keyed skeleton - mocap or a Mixamo FBX. On a skeleton the tool solves the legs itself and leaves no IK handles or helper nodes behind. World-space arm controls - IK, poles, props - ride with the body; the &lt;strong&gt;Carried&lt;/strong&gt; list can be edited by hand.&lt;/p&gt;
+&lt;h3&gt;Game rigs&lt;/h3&gt;
+&lt;p&gt;Keys on locked attributes are no obstacle: the tool unlocks them for Apply and the Original / Result switch and locks them back. A rig built in metres inside a scene in centimetres is recognised by its height, and km/h and cm/s are counted by its own metre; to change the scale, click the Per cycle numbers. A root-motion skeleton next to the body counts as the same character, and keys land exactly even on a pelvis control under the rig's main control.&lt;/p&gt;
 &lt;h3&gt;Any direction&lt;/h3&gt;
 &lt;p&gt;Forward, back, strafe, diagonal: the stride changes along the character's real path. The tool names the direction from where the head looks; if it guesses wrong, pick the right one in the Moves list.&lt;/p&gt;
 &lt;h3&gt;In place and root motion&lt;/h3&gt;
@@ -537,6 +540,7 @@
 &lt;ul&gt;&lt;li&gt;Autodesk Maya 2019–2026, Windows&lt;/li&gt;&lt;li&gt;install: drag one file into Maya, it installs for every version at once; update the same way with Update&lt;/li&gt;&lt;li&gt;archive 1.7 MB&lt;/li&gt;&lt;li&gt;English labels; hints and manual in English and Russian&lt;/li&gt;&lt;li&gt;free, open source, MIT license&lt;/li&gt;&lt;/ul&gt;" data-ru="&lt;p&gt;EOV Loco Speed меняет скорость цикла ходьбы, бега или стрейфа в Maya так, чтобы ступни не скользили по полу. Шаг становится длиннее или чаще, таз опускается, сколько нужно, опорные ступни стоят на месте, а цикл остаётся замкнутым. Это не замена ручной работе, а чистая основа для неё — в два клика.&lt;/p&gt;
 &lt;h3&gt;Три нажатия&lt;/h3&gt;
 &lt;p&gt;Выделите любой контрол или сустав персонажа и нажмите &lt;strong&gt;Detect from selection&lt;/strong&gt; — тул сам найдёт таз, ступни и контролы рук и прочитает цикл из диапазона проигрывания. Введите новую скорость и нажмите &lt;strong&gt;Apply as a copy&lt;/strong&gt;. Всё.&lt;/p&gt;
+&lt;p&gt;Окно компактное: сверху персонаж, ниже цель и итог «было → станет». Длина цикла, ползунок шага и галочки свёрнуты в строку &lt;strong&gt;More&lt;/strong&gt; — а всё, что там отличается от умолчаний, видно в ней янтарным.&lt;/p&gt;
 &lt;h3&gt;Цель — как удобно&lt;/h3&gt;
 &lt;p&gt;Скорость задаётся в км/ч, в см/с — тем числом, что стоит в движке (Max Walk Speed в Unreal: 90, 250), — в метрах за цикл или в процентах от исходной. Цикл идёт на 90, нужно 120 — впишите 120 или дотяните ползунок, считать ничего не надо. Ползунок &lt;strong&gt;Longer steps ↔ Faster steps&lt;/strong&gt; решает, чем её добрать: шире шагом в прежнем темпе, тем же шагом чаще или поровну, как ускоряется живой человек. Нужен цикл ровно на 30 кадров под движок — &lt;strong&gt;Cycle frames&lt;/strong&gt; задаёт длину цикла руками, &lt;strong&gt;Whole frames&lt;/strong&gt; округляет до целых кадров.&lt;/p&gt;
 &lt;h3&gt;Видно до Apply&lt;/h3&gt;
@@ -545,6 +549,8 @@
 &lt;p&gt;Тул знает, сколько может этот персонаж, не меняя походки: насколько дотягиваются его ноги и какой темп ещё похож на шаг. Около предела линия желтеет, за пределом краснеет, а причина написана словами. Утрированный шаг всё равно можно применить — иногда именно он и нужен.&lt;/p&gt;
 &lt;h3&gt;Риг и мокап&lt;/h3&gt;
 &lt;p&gt;Работает с ригом (IK-контролы ног) и с голым скелетом с ключами — мокапом или FBX из Mixamo. На скелете ноги решает сам тул: никаких IK-хендлов и вспомогательных узлов в сцене после него не остаётся. Контролы рук в мировом пространстве — IK, поулы, оружие — едут вместе с телом; список &lt;strong&gt;Carried&lt;/strong&gt; можно поправить руками.&lt;/p&gt;
+&lt;h3&gt;Игровые риги&lt;/h3&gt;
+&lt;p&gt;Ключи на запертых атрибутах — не помеха: тул отпирает их на время Apply и переключения Original / Result и запирает обратно. Риг, собранный в метрах в сцене в сантиметрах, тул узнаёт по росту и считает км/ч и см/с по его метру; поменять масштаб — щелчок по числам Per cycle. Скелет root motion рядом с телом считается частью того же персонажа, а ключи точно ложатся и на контрол таза под общим контролом рига.&lt;/p&gt;
 &lt;h3&gt;Любое направление&lt;/h3&gt;
 &lt;p&gt;Вперёд, назад, стрейф, диагональ — шаг меняется вдоль настоящего пути персонажа. Направление тул называет сам по взгляду головы; ошибся — выберите верное в списке Moves.&lt;/p&gt;
 &lt;h3&gt;Клип на месте и root motion&lt;/h3&gt;
@@ -562,6 +568,7 @@
       <p>EOV Loco Speed changes the speed of a walk, run or strafe cycle in Maya without the feet sliding on the floor. The stride gets longer or quicker, the pelvis drops as much as it has to, planted feet stay put and the cycle stays seamless. It does not replace your hand work - it gives you a clean base for it, in two clicks.</p>
 <h3>Three clicks</h3>
 <p>Select any control or joint of the character and press <strong>Detect from selection</strong>: the tool finds the pelvis, feet and arm controls and reads the cycle from the playback range. Type a new speed and press <strong>Apply as a copy</strong>. That is it.</p>
+<p>The window is compact: the character on top, then the target and the before → after summary. Cycle length, the step slider and the checkboxes fold into one <strong>More</strong> line, and anything there that differs from the defaults shows in that line in amber.</p>
 <h3>The target, your way</h3>
 <p>Set the speed in km/h, in cm/s — the number your engine has (Unreal's Max Walk Speed: 90, 250) — in metres per cycle or as a percent of the source. The cycle goes at 90, you need 120 — type 120 or drag the slider, no math. The <strong>Longer steps ↔ Faster steps</strong> slider decides how to get there: wider steps at the same tempo, the same step more often, or half and half, the way a real person speeds up. Need a cycle of exactly 30 frames for the engine? <strong>Cycle frames</strong> sets the length by hand, <strong>Whole frames</strong> rounds it to whole frames.</p>
 <h3>See it before Apply</h3>
@@ -570,6 +577,8 @@
 <p>The tool knows what this character can do without changing the gait: how far the legs reach and which tempo still reads as the same walk. Near the limit the line turns yellow, past it red, and the reason is spelled out. An exaggerated stride can still be applied - sometimes that is exactly the point.</p>
 <h3>Rigs and mocap</h3>
 <p>It works on a rig (IK leg controls) and on a bare keyed skeleton - mocap or a Mixamo FBX. On a skeleton the tool solves the legs itself and leaves no IK handles or helper nodes behind. World-space arm controls - IK, poles, props - ride with the body; the <strong>Carried</strong> list can be edited by hand.</p>
+<h3>Game rigs</h3>
+<p>Keys on locked attributes are no obstacle: the tool unlocks them for Apply and the Original / Result switch and locks them back. A rig built in metres inside a scene in centimetres is recognised by its height, and km/h and cm/s are counted by its own metre; to change the scale, click the Per cycle numbers. A root-motion skeleton next to the body counts as the same character, and keys land exactly even on a pelvis control under the rig's main control.</p>
 <h3>Any direction</h3>
 <p>Forward, back, strafe, diagonal: the stride changes along the character's real path. The tool names the direction from where the head looks; if it guesses wrong, pick the right one in the Moves list.</p>
 <h3>In place and root motion</h3>
@@ -653,7 +662,7 @@
   <div class="section">
     <h2><span data-en="// Specs" data-ru="// Характеристики">// Specs</span></h2>
     <div class="specs">
-      <div class="spec-row"><div class="spec-key"><span data-en="Version" data-ru="Версия">Version</span></div><div class="spec-val"><span>0.1.29</span></div></div>
+      <div class="spec-row"><div class="spec-key"><span data-en="Version" data-ru="Версия">Version</span></div><div class="spec-val"><span>0.1.38</span></div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Platform" data-ru="Платформа">Platform</span></div><div class="spec-val">Autodesk Maya 2019–2026</div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Price" data-ru="Цена">Price</span></div><div class="spec-val"><span>Free (MIT)</span></div></div>
       <div class="spec-row"><div class="spec-key"><span data-en="Interface" data-ru="Язык интерфейса">Interface</span></div><div class="spec-val">EN labels; hints and manual EN / RU</div></div>
@@ -679,9 +688,73 @@
       
       <div class="ver-row latest">
         <div class="ver-head">
+          <span class="ver-num">0.1.38</span>
+          <span class="ver-date">2026-12-30</span>
+          <span class="ver-tag"><span data-en="LATEST" data-ru="АКТУАЛЬНАЯ">LATEST</span></span>
+          
+          <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Loco_Speed/EovLocoSpeed-0.1.38.zip" download>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
+            1.7 Mb
+          </a>
+          
+        </div>
+        
+        <div class="ver-what prose clampable" data-en="&lt;p&gt;Game rigs, a compact window and a shared shelf.&lt;/p&gt;
+&lt;h3&gt;Shared shelf eov_shelf.&lt;/h3&gt;
+&lt;p&gt;The button goes on the shared shelf eov_shelf, next to my other Maya tools; the installer does not touch your own shelves. When the last of these tools is removed, the empty shelf goes too, and Maya does not complain about it at the next start.&lt;/p&gt;
+&lt;h3&gt;Locked attributes.&lt;/h3&gt;
+&lt;p&gt;A rig whose keyed attributes are locked afterwards no longer breaks Apply, Original and Result: the tool unlocks them while it works and locks them back. An attribute locked inside a reference gets a clear message, and the scene stays as it was.&lt;/p&gt;
+&lt;h3&gt;Rig scale.&lt;/h3&gt;
+&lt;p&gt;A rig built in metres in a scene set to centimetres is recognised by its pelvis height at Detect, and km/h, cm/s and metres per cycle are counted by the rig's own metre. The Per cycle numbers then turn amber, and a click on them sets the scale by hand. The choice is kept in the scene, for each character on its own.&lt;/p&gt;
+&lt;h3&gt;No false alarm.&lt;/h3&gt;
+&lt;p&gt;A root-motion skeleton next to the body (a joint with foot targets in the same group) is part of the same character, not &quot;one more character in the scene&quot;. A real second character in that group still gets the warning.&lt;/p&gt;
+&lt;h3&gt;Exact keys on a complex rig.&lt;/h3&gt;
+&lt;p&gt;A pelvis control under the rig's main control no longer gets the shift twice, and controls the rig moves through its own wiring no longer lag behind when the tempo changes.&lt;/p&gt;
+&lt;h3&gt;Compact window.&lt;/h3&gt;
+&lt;p&gt;CYCLE folds into a one-line summary and opens by itself when there is something to check. Cycle length, the step slider and the checkboxes sit under the More line, which shows in amber whatever differs from the defaults. Closing Setup shrinks the window back.&lt;/p&gt;
+&lt;h3&gt;Manual.&lt;/h3&gt;
+&lt;p&gt;The compact view, the More line and the scale are described, the pictures re-shot.&lt;/p&gt;" data-ru="&lt;p&gt;Игровые риги, компактное окно и общая полка.&lt;/p&gt;
+&lt;h3&gt;Общая полка eov_shelf.&lt;/h3&gt;
+&lt;p&gt;Кнопка тула встаёт на общую полку eov_shelf — рядом с кнопками других моих тулов для Maya; ваши полки установщик не трогает. Удалили последний такой тул — пустая полка уходит сама, и Maya не ругается на неё при следующем запуске.&lt;/p&gt;
+&lt;h3&gt;Запертые атрибуты.&lt;/h3&gt;
+&lt;p&gt;Риг, где атрибуты с ключами потом заперты, больше не ломает Apply, Original и Result: тул отпирает их на время работы и запирает обратно. Если атрибут заперт внутри референса и не отпирается — понятное сообщение, а сцена не меняется.&lt;/p&gt;
+&lt;h3&gt;Масштаб рига.&lt;/h3&gt;
+&lt;p&gt;Риг собран в метрах, а сцена в сантиметрах — тул узнаёт это по высоте таза при Detect и считает км/ч, см/с и метры за цикл по метру рига. Числа Per cycle тогда янтарные, а щелчок по ним задаёт масштаб руками. Выбор хранится в сцене, у каждого персонажа свой.&lt;/p&gt;
+&lt;h3&gt;Без ложной тревоги.&lt;/h3&gt;
+&lt;p&gt;Скелет root motion рядом с телом (сустав с целями стоп в той же группе) — часть того же персонажа, а не «ещё один персонаж в сцене». Настоящий второй персонаж в той же группе по-прежнему вызывает предупреждение.&lt;/p&gt;
+&lt;h3&gt;Точные ключи на сложном риге.&lt;/h3&gt;
+&lt;p&gt;Контрол таза под общим контролом рига больше не получает сдвиг дважды, контролы, которые риг двигает своими связями, не отстают при смене темпа.&lt;/p&gt;
+&lt;h3&gt;Компактное окно.&lt;/h3&gt;
+&lt;p&gt;CYCLE свёрнут в строку-сводку и сам раскрывается, когда есть что проверить. Длина цикла, ползунок шага и галочки — под строкой More; всё, что отличается от умолчаний, видно в ней янтарным. Закрытие Setup поджимает окно.&lt;/p&gt;
+&lt;h3&gt;Справка.&lt;/h3&gt;
+&lt;p&gt;Описаны компактный вид, строка More и масштаб, снимки пересняты.&lt;/p&gt;"><p>Game rigs, a compact window and a shared shelf.</p>
+<h3>Shared shelf eov_shelf.</h3>
+<p>The button goes on the shared shelf eov_shelf, next to my other Maya tools; the installer does not touch your own shelves. When the last of these tools is removed, the empty shelf goes too, and Maya does not complain about it at the next start.</p>
+<h3>Locked attributes.</h3>
+<p>A rig whose keyed attributes are locked afterwards no longer breaks Apply, Original and Result: the tool unlocks them while it works and locks them back. An attribute locked inside a reference gets a clear message, and the scene stays as it was.</p>
+<h3>Rig scale.</h3>
+<p>A rig built in metres in a scene set to centimetres is recognised by its pelvis height at Detect, and km/h, cm/s and metres per cycle are counted by the rig's own metre. The Per cycle numbers then turn amber, and a click on them sets the scale by hand. The choice is kept in the scene, for each character on its own.</p>
+<h3>No false alarm.</h3>
+<p>A root-motion skeleton next to the body (a joint with foot targets in the same group) is part of the same character, not "one more character in the scene". A real second character in that group still gets the warning.</p>
+<h3>Exact keys on a complex rig.</h3>
+<p>A pelvis control under the rig's main control no longer gets the shift twice, and controls the rig moves through its own wiring no longer lag behind when the tempo changes.</p>
+<h3>Compact window.</h3>
+<p>CYCLE folds into a one-line summary and opens by itself when there is something to check. Cycle length, the step slider and the checkboxes sit under the More line, which shows in amber whatever differs from the defaults. Closing Setup shrinks the window back.</p>
+<h3>Manual.</h3>
+<p>The compact view, the More line and the scale are described, the pictures re-shot.</p></div>
+        <button class="prose-more" type="button" onclick="toggleProse(this)" hidden>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg>
+          <span class="on-closed"><span data-en="Read more" data-ru="Развернуть">Read more</span></span>
+          <span class="on-open"><span data-en="Show less" data-ru="Свернуть">Show less</span></span>
+        </button>
+        
+      </div>
+      
+      <div class="ver-row">
+        <div class="ver-head">
           <span class="ver-num">0.1.29</span>
           <span class="ver-date">2026-11-20</span>
-          <span class="ver-tag"><span data-en="LATEST" data-ru="АКТУАЛЬНАЯ">LATEST</span></span>
+          
           
           <a class="ver-get" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Loco_Speed/EovLocoSpeed-0.1.29.zip" download>
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
@@ -755,7 +828,7 @@
 <footer>
   <div class="wrap">
     <span><a href="index.html">e.melnikov.dev</a> <span data-en="— free software, no catch" data-ru="— бесплатные программы, без подвоха">— free software, no catch</span></span>
-    <span>EOV Loco Speed v0.1.29 · 2026-11-20</span>
+    <span>EOV Loco Speed v0.1.38 · 2026-12-30</span>
   </div>
 </footer>
 
