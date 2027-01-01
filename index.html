@@ -486,71 +486,6 @@
   .social-btn:hover { border-color: rgba(0,229,255,.4); color: var(--accent); }
   .social-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
 
-  /* ── new release ── */
-  .release-card {
-    background: var(--bg2);
-    border: 1px solid rgba(0,229,255,.25);
-    border-radius: 16px;
-    overflow: hidden;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    position: relative;
-  }
-  @media (max-width: 680px) { .release-card { grid-template-columns: 1fr; } }
-  .release-card::before {
-    content: '';
-    position: absolute; top: 0; left: 0; right: 0; height: 2px;
-    background: linear-gradient(90deg, var(--accent2), var(--accent));
-  }
-  .release-screenshot {
-    overflow: hidden;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .release-screenshot img {
-    width: 100%; height: auto;
-    display: block;
-    opacity: .85;
-    transition: opacity .3s;
-  }
-  .release-card:hover .release-screenshot img { opacity: 1; }
-  .release-info {
-    padding: 36px;
-    display: flex; flex-direction: column; gap: 16px; justify-content: center;
-  }
-  .release-badge {
-    display: inline-flex; align-items: center; gap: 6px;
-    font-family: var(--mono); font-size: 10px; letter-spacing: .1em;
-    color: var(--accent); background: rgba(0,229,255,.08);
-    border: 1px solid rgba(0,229,255,.2);
-    border-radius: 20px; padding: 3px 10px;
-    width: fit-content;
-  }
-  .release-badge::before {
-    content: ''; width: 5px; height: 5px;
-    background: var(--accent); border-radius: 50%;
-    animation: pulse 2s ease-in-out infinite;
-  }
-  .release-title {
-    font-size: 26px; font-weight: 500; line-height: 1.2;
-  }
-  .release-title strong {
-    background: linear-gradient(135deg, var(--accent), var(--accent2));
-    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-  .release-desc {
-    font-size: 14px; color: var(--muted); line-height: 1.7;
-  }
-  .release-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
-  .btn-details {
-    display: inline-flex; align-items: center; gap: 6px;
-    font-family: var(--mono); font-size: 11px; font-weight: 500;
-    letter-spacing: .06em; padding: 8px 16px; border-radius: 8px;
-    text-decoration: none; transition: all .2s;
-    border: 1px solid var(--border); color: var(--muted); background: var(--bg3);
-  }
-  .btn-details:hover { border-color: rgba(0,229,255,.4); color: var(--accent); }
-  .btn-details svg { width: 12px; height: 12px; }
 
   /* ── filters ── */
   .filters {
@@ -655,6 +590,24 @@
   .hub-shot { display: block; flex: none; width: 300px; align-self: stretch; }
   .hub-shot img { display: block; width: 100%; height: 100%; max-height: 176px; object-fit: cover; }
 
+  /* «Новый релиз»: нижняя строка блока LaunchPult, вся ведёт на страницу программы */
+  .hub { flex-wrap: wrap; row-gap: 0; }
+  .hub-info { flex: 1 1 0; }
+  .hub-new {
+    flex: 1 1 100%; min-width: 0; display: flex; align-items: baseline; gap: 18px; padding: 17px 22px 18px;
+    border-top: 1px solid rgba(0,229,255,.2); background: rgba(13,15,20,.45);
+    text-decoration: none; color: var(--text); font-size: 15px; line-height: 1.4; transition: background .2s;
+  }
+  .hub-new:hover { background: rgba(13,15,20,.2); }
+  .hub-new:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; border-radius: 0 0 13px 13px; }
+  .hub-new-label { flex: none; font: 600 14px var(--mono); letter-spacing: .03em; color: #34d399; }
+  .hub-new-main { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hub-new-main b { font-weight: 600; }
+  .hub-new-main i { font: 12px var(--mono); color: #94a3b8; margin: 0 12px 0 6px; }
+  .hub-new-desc { font-size: 13px; color: #b4c0d0; }
+  .hub-new-more { flex: none; font-size: 14px; color: var(--accent); }
+  .hub-new:hover .hub-new-more { text-decoration: underline; text-underline-offset: 3px; }
+
   /* ── что сейчас показано: строка над плитками, пока включён фильтр ── */
   .shown { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; font-size: 14px; color: #c3cede; }
   .shown[hidden] { display: none; }
@@ -664,17 +617,23 @@
     .intro { grid-template-columns: 1fr; gap: 18px; }
     .doors { grid-template-columns: 1fr; gap: 8px; }
     .door-apps { display: none; }
-    .hub { flex-direction: column-reverse; gap: 0; }
-    .hub-info { padding: 16px 18px 18px; }
-    .hub-shot { width: 100%; }
+    .hub { gap: 0; }
+    .hub-info { flex-basis: 100%; padding: 16px 18px 18px; }
+    .hub-shot { order: -1; width: 100%; }
+    .hub-new { padding: 15px 18px 16px; }
     .hub-shot img { height: auto; max-height: none; }
+  }
+  @media (max-width: 640px) {
+    .hub-new { flex-wrap: wrap; gap: 5px 12px; }
+    .hub-new-main { flex-basis: 100%; white-space: normal; }
+    .hub-new-desc, .hub-new-more { display: none; }
   }
   @media (max-width: 680px) { .nav-links a.nav-hub { display: none; } } /* в меню телефона нет места */
   @media (max-width: 560px) { .os-btn { flex: 1 1 100%; justify-content: space-between; } }
   @media (max-width: 480px) { .quick-head { flex-direction: column; align-items: flex-start; } }
 
   /* ── disclaimer: строка под LaunchPult, раскрывается ── */
-  .disclaimer { margin-top: 12px; }
+  .disclaimer { margin-top: 18px; }
   .disclaimer summary { cursor: pointer; display: inline-block; color: #fbbf24; font-weight: 500; font-size: 13px; list-style: none; }
   .disclaimer summary::-webkit-details-marker { display: none; }
   .disclaimer summary::after { content: " ▾"; }
@@ -794,6 +753,13 @@
     <a class="hub-shot" href="LaunchPult-versions.html">
       <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/LaunchPult/LaunchPult_poster.jpg" alt="LaunchPult" data-only="en">
       <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/LaunchPult/LaunchPult_poster_ru.jpg" alt="LaunchPult" data-only="ru">
+    </a>
+    
+    
+    <a class="hub-new" id="new-release" href="EOV_SmartVideoConverter-versions.html">
+      <span class="hub-new-label"><span data-en="New release" data-ru="Новый релиз">New release</span></span>
+      <span class="hub-new-main"><b>EOV SmartVideoConverter</b><i>v2.05.7</i><span class="hub-new-desc"><span data-en="Compresses camera footage (.MOV, .MP4) to H.264 in batches - a whole folder with one button, on the graphics card and the processor at once." data-ru="Пачками сжимает видео с камер (.MOV, .MP4) в H.264 — папку целиком одной кнопкой, на видеокарте и процессоре сразу.">Compresses camera footage (.MOV, .MP4) to H.264 in batches - a whole folder with one button, on the graphics card and the processor at once.</span></span></span>
+      <span class="hub-new-more"><span data-en="Details →" data-ru="Подробнее →">Details →</span></span>
     </a>
     
   </div>
@@ -2648,8 +2614,6 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
     </div>
   </div>
 </div>
-
-
 
 
 
