@@ -95,36 +95,17 @@
   .nav-links a.nav-news { color: var(--accent); }
   .nav-links a.nav-news:hover { color: #5eefff; }
 
-  /* "All News" CTA button under the New Release card */
-  .all-news-cta { display: flex; justify-content: center; margin-top: 10px; }
-  .btn-all-news {
-    display: inline-flex; align-items: center; gap: 10px;
-    background: linear-gradient(135deg, rgba(0,229,255,.14), rgba(124,58,237,.14));
-    border: 1px solid rgba(0,229,255,.35);
-    color: var(--accent);
-    font-family: var(--mono); font-size: 12px; font-weight: 500;
-    letter-spacing: .1em; padding: 13px 30px; border-radius: 10px;
-    text-decoration: none;
-    transition: background .2s, border-color .2s, transform .15s;
-  }
-  .btn-all-news:hover {
-    background: linear-gradient(135deg, rgba(0,229,255,.24), rgba(124,58,237,.24));
-    border-color: rgba(0,229,255,.65);
-    transform: translateY(-1px);
-  }
-  .btn-all-news svg { flex-shrink: 0; }
-  .btn-all-news svg:first-child { width: 16px; height: 16px; }
-  .btn-all-news svg:last-child { width: 14px; height: 14px; }
-
-  /* ── update news (above new release) ── */
-  .update-news { padding-bottom: 0; margin-bottom: 0; }
-  .updates-list { display: flex; flex-direction: column; gap: 10px; }
+  /* ── update news ── */
+  .updates-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .link-all { font: 500 12px var(--mono); color: var(--accent); text-decoration: none; white-space: nowrap; }
+  .link-all:hover { text-decoration: underline; }
+  @media (max-width: 900px) { .updates-list { grid-template-columns: 1fr; } }
   .update-row {
     display: flex; align-items: center; gap: 14px;
     background: var(--bg2);
     border: 1px solid var(--border);
     border-radius: 10px;
-    padding: 14px 18px;
+    padding: 8px 14px; min-width: 0;
     text-decoration: none; color: var(--text);
     transition: border-color .2s, transform .2s;
   }
@@ -154,83 +135,62 @@
     }
   }
 
-  /* ── hero ── */
-  .hero { padding: 100px 0 80px; text-align: center; }
-  .hero-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-family: var(--mono);
-    font-size: 11px;
-    color: var(--accent);
-    background: rgba(0,229,255,.08);
-    border: 1px solid rgba(0,229,255,.2);
-    border-radius: 20px;
-    padding: 4px 12px;
-    margin-bottom: 28px;
-    letter-spacing: .08em;
+  /* ── шапка: для кого сайт и кто автор ── */
+  .wrap { max-width: 1440px; }
+  .intro { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; align-items: center; padding: 30px 0 20px; }
+  h1 {
+    font-size: clamp(26px, 2.9vw, 42px); font-weight: 600; line-height: 1.15;
+    letter-spacing: -.02em; text-wrap: balance;
   }
-  .hero-badge::before {
-    content: '';
-    width: 6px; height: 6px;
-    background: var(--accent);
-    border-radius: 50%;
-    animation: pulse 2s ease-in-out infinite;
+  .author { display: flex; gap: 12px; align-items: center; color: #a9b6c8; text-decoration: none; font-size: 13.5px; line-height: 1.45; }
+  .author img {
+    width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: 50% 22%;
+    border: 2px solid rgba(0,229,255,.4); flex: none; transition: border-color .2s;
   }
+  .author:hover img { border-color: var(--accent); }
+  .author b { display: block; color: var(--text); font-weight: 600; }
   @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
 
-  h1 {
-    font-size: clamp(36px, 6vw, 64px);
-    font-weight: 300;
-    line-height: 1.1;
-    letter-spacing: -.03em;
-    margin-bottom: 20px;
+  /* ── быстрый фильтр: три направления ── */
+  .quick-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 10px; }
+  .quick-head h2 { font-size: 15px; font-weight: 500; color: #a9b6c8; }
+  .btn-all {
+    font: 500 13px var(--sans); padding: 8px 16px; border-radius: 9px; cursor: pointer; white-space: nowrap;
+    color: var(--accent); background: rgba(0,229,255,.07); border: 1px solid rgba(0,229,255,.4);
+    transition: background .2s, color .2s;
   }
-  h1 strong {
-    font-weight: 700;
-    background: linear-gradient(135deg, var(--accent), var(--accent2));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+  .btn-all:hover { background: rgba(0,229,255,.16); }
+  .filtered .btn-all { background: var(--accent); color: #06141a; }   /* фильтр включён: возврат на виду */
+  .doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .door {
+    display: flex; flex-direction: column; gap: 6px; padding: 14px 18px; text-align: left; font-family: inherit;
+    border: 1px solid rgba(251,191,36,.3); border-radius: 12px; background: rgba(251,191,36,.05);
+    color: var(--text); cursor: pointer; transition: border-color .2s, background .2s;
   }
-
-  .hero-sub {
-    font-size: 17px;
-    color: var(--muted);
-    max-width: 480px;
-    margin: 0 auto 40px;
-    line-height: 1.7;
-    font-weight: 300;
+  .door:hover { border-color: rgba(251,191,36,.7); }
+  .door.active { border-color: #fbbf24; background: rgba(251,191,36,.16); box-shadow: inset 0 0 0 1px #fbbf24; }
+  .door-title { display: flex; justify-content: space-between; width: 100%; font-size: 18px; font-weight: 600; color: #fcd34d; }
+  .door-title b { font: 700 15px var(--mono); opacity: .8; }
+  .door-text { font-size: 14px; line-height: 1.5; }
+  .door-apps { font-size: 12.5px; color: #8b9ab0; }
+  .os-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin: 12px 0; }
+  .os-btn {
+    display: inline-flex; align-items: center; gap: 12px; font: 500 14.5px var(--sans); padding: 10px 20px;
+    border-radius: 10px; cursor: pointer; color: var(--text); background: rgba(0,229,255,.05);
+    border: 1px solid rgba(0,229,255,.3); transition: border-color .2s, background .2s;
   }
-
-  .hero-stats {
-    display: flex;
-    justify-content: center;
-    gap: 40px;
-    flex-wrap: wrap;
-  }
-  .stat { text-align: center; }
-  .stat-num {
-    font-family: var(--mono);
-    font-size: 28px;
-    font-weight: 700;
-    color: var(--accent);
-    display: block;
-  }
-  .stat-label {
-    font-size: 12px;
-    color: var(--muted);
-    letter-spacing: .06em;
-    text-transform: uppercase;
-  }
+  .os-btn b { font: 700 13px var(--mono); color: var(--accent); }
+  .os-btn:hover { border-color: rgba(0,229,255,.7); }
+  .os-btn.active { border-color: var(--accent); background: rgba(0,229,255,.18); box-shadow: inset 0 0 0 1px var(--accent); }
+  button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   /* ── section ── */
-  .section { padding: 80px 0; }
+  .section { padding: 28px 0; }
   .section-header {
     display: flex;
     align-items: center;
     gap: 12px;
-    margin-bottom: 40px;
+    margin-bottom: 16px;
   }
   .section-header h2 {
     font-family: var(--mono);
@@ -247,16 +207,16 @@
   }
 
   /* ── cards grid ── */
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(285px, 1fr)); gap: 16px; }
 
   .card {
     background: var(--bg2);
     border: 1px solid var(--border);
     border-radius: 12px;
-    padding: 20px;
+    padding: 14px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 9px;
     transition: border-color .2s, transform .2s;
     position: relative;
     overflow: hidden;
@@ -309,7 +269,6 @@
 
   /* ── Чаще всего скачивают ── места без чисел, порядок из core/download_stats */
   .popular { padding-top: 0; }
-  .pop-hint { font-family: var(--mono); font-size: 11px; color: var(--muted); margin: -18px 0 22px; }
   .pop-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
   .pop-item {
     position: relative; display: flex; flex-direction: column; gap: 10px;
@@ -365,21 +324,21 @@
   }
 
   .card-title {
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 500;
     color: var(--text);
   }
-  /* Описание обрезается ровно на шести строках — хоть посреди слова.
+  /* Описание обрезается ровно на пяти строках — хоть посреди слова.
      Высота задана жёстко, поэтому все карточки в сетке одинаковые
      независимо от того, два предложения в описании или двадцать. */
   .card-desc {
-    font-size: 14px;
-    color: var(--muted);
-    line-height: 1.65;
-    height: calc(14px * 1.65 * 6);
+    font-size: 13.5px;
+    color: #8b9ab0;
+    line-height: 1.55;
+    height: calc(13.5px * 1.55 * 5);
     overflow: hidden;
     display: -webkit-box;
-    -webkit-line-clamp: 6;
+    -webkit-line-clamp: 5;
     -webkit-box-orient: vertical;
   }
 
@@ -462,7 +421,7 @@
     background: var(--bg2);
     border: 1px solid var(--border);
     border-radius: 12px;
-    padding: 40px;
+    padding: 24px;
   }
 
   .about-text h3 {
@@ -528,10 +487,6 @@
   .social-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
 
   /* ── new release ── */
-  .new-release {
-    margin-bottom: 64px;
-    padding-top: 32px;
-  }
   .release-card {
     background: var(--bg2);
     border: 1px solid rgba(0,229,255,.25);
@@ -601,7 +556,8 @@
   .filters {
     display: flex;
     gap: 8px;
-    margin-bottom: 32px;
+    align-items: center;
+    margin-bottom: 16px;
     flex-wrap: wrap;
   }
   .filter-btn {
@@ -623,12 +579,6 @@
     border-color: rgba(0,229,255,.5);
     color: var(--accent);
   }
-  /* черта между платформами и «кому» */
-  .filter-sep { width: 1px; align-self: stretch; margin: 4px 6px; background: rgba(251,191,36,.25); }
-  /* кнопки «кому» — янтарные, как бейджи ТОП, чтобы отличались от платформ */
-  .filter-btn.aud { color: rgba(251,191,36,.85); border-color: rgba(251,191,36,.35); background: rgba(251,191,36,.04); }
-  .filter-btn.aud:hover { color: #fde68a; border-color: rgba(251,191,36,.65); }
-  .filter-btn.aud.active { color: #fbbf24; background: rgba(251,191,36,.14); border-color: rgba(251,191,36,.7); box-shadow: 0 0 14px rgba(251,191,36,.18); }
   .card[data-cat] { transition: opacity .2s, transform .2s; }
   .card.hidden { display: none; }
 
@@ -637,8 +587,8 @@
   .catalog-search {
     display: block;
     width: 100%;
-    margin-bottom: 16px;
-    padding: 12px 18px;
+    margin-bottom: 12px;
+    padding: 9px 16px;
     font-family: inherit;
     font-size: 16px; /* меньше 16px iOS приближает страницу при вводе */
     color: var(--text);
@@ -651,15 +601,7 @@
   .catalog-search::placeholder { color: var(--muted); }
   .catalog-search:hover { border-color: rgba(0,229,255,.4); }
   .catalog-search:focus { border-color: rgba(0,229,255,.7); }
-  .catalog-search[hidden], .catalog-count[hidden], .catalog-empty[hidden], .pager[hidden] { display: none; }
-  .catalog-count {
-    margin-left: auto;
-    align-self: center;
-    font-family: var(--mono);
-    font-size: 11px;
-    letter-spacing: .08em;
-    color: var(--muted);
-  }
+  .catalog-search[hidden], .catalog-empty[hidden], .pager[hidden] { display: none; }
   .catalog-empty {
     padding: 48px 0;
     text-align: center;
@@ -693,21 +635,52 @@
   }
   .pager button:disabled { opacity: .35; cursor: default; }
 
-  /* ── disclaimer (under the hero stats) ── */
-  .disclaimer {
-    max-width: 760px; margin: 40px auto 0; text-align: left;
-    border: 1px solid rgba(251, 191, 36, 0.35); border-radius: 10px;
-    background: rgba(251, 191, 36, 0.04);
+  /* ── LaunchPult: установщик остальных программ, свой блок над каталогом ── */
+  .hub {
+    display: flex; gap: 24px; align-items: center; overflow: hidden; scroll-margin-top: 72px;
+    border: 1px solid rgba(0,229,255,.45); border-radius: 14px;
+    background: linear-gradient(135deg, rgba(0,229,255,.1), rgba(124,58,237,.14)), var(--bg2);
   }
-  .disclaimer summary {
-    cursor: pointer; padding: 12px 18px; text-align: center;
-    color: #fbbf24; font-weight: 600; font-size: 15px; list-style: none;
+  .hub-info { flex: 1; min-width: 0; padding: 16px 0 16px 22px; display: flex; flex-direction: column; gap: 8px; }
+  .hub-info h2 { font-size: 22px; line-height: 1.25; font-weight: 600; }
+  .hub-info p { font-size: 14.5px; line-height: 1.55; color: #c3cede; }
+  .hub-actions { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+  .hub-download {
+    font: 700 13px var(--mono); letter-spacing: .05em; padding: 12px 18px; border-radius: 10px;
+    text-decoration: none; color: #06141a; background: var(--accent); transition: background .2s;
   }
+  .hub-download:hover { background: #5eefff; }
+  .hub-more { font-size: 13.5px; color: var(--accent); text-underline-offset: 3px; }
+  .hub-ver { font: 11px var(--mono); color: #94a3b8; }
+  .hub-shot { display: block; flex: none; width: 300px; align-self: stretch; }
+  .hub-shot img { display: block; width: 100%; height: 100%; max-height: 176px; object-fit: cover; }
+
+  /* ── что сейчас показано: строка над плитками, пока включён фильтр ── */
+  .shown { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; font-size: 14px; color: #c3cede; }
+  .shown[hidden] { display: none; }
+  .shown b { color: #fcd34d; font-weight: 600; }
+
+  @media (max-width: 900px) {
+    .intro { grid-template-columns: 1fr; gap: 18px; }
+    .doors { grid-template-columns: 1fr; gap: 8px; }
+    .door-apps { display: none; }
+    .hub { flex-direction: column-reverse; gap: 0; }
+    .hub-info { padding: 16px 18px 18px; }
+    .hub-shot { width: 100%; }
+    .hub-shot img { height: auto; max-height: none; }
+  }
+  @media (max-width: 680px) { .nav-links a.nav-hub { display: none; } } /* в меню телефона нет места */
+  @media (max-width: 560px) { .os-btn { flex: 1 1 100%; justify-content: space-between; } }
+  @media (max-width: 480px) { .quick-head { flex-direction: column; align-items: flex-start; } }
+
+  /* ── disclaimer: строка под LaunchPult, раскрывается ── */
+  .disclaimer { margin-top: 12px; }
+  .disclaimer summary { cursor: pointer; display: inline-block; color: #fbbf24; font-weight: 500; font-size: 13px; list-style: none; }
   .disclaimer summary::-webkit-details-marker { display: none; }
   .disclaimer summary::after { content: " ▾"; }
   .disclaimer[open] summary::after { content: " ▴"; }
   .disclaimer summary:hover { color: #fcd34d; }
-  .disclaimer-body { padding: 0 22px 18px; color: var(--text); font-size: 14px; line-height: 1.6; }
+  .disclaimer-body { max-width: 820px; padding: 12px 0 0; color: var(--text); font-size: 14px; line-height: 1.6; }
   .disclaimer-body h4 { margin: 16px 0 6px; color: #fbbf24; font-size: 14px; }
   .disclaimer-body p { margin: 8px 0; }
   .disclaimer-body ul { margin: 6px 0; padding-left: 22px; }
@@ -748,6 +721,7 @@
   <div class="wrap">
     <a href="#" class="nav-logo">e.melnikov<span>.dev</span></a>
     <div class="nav-links">
+      <a href="#launchpult" class="nav-news nav-hub">LaunchPult</a>
       <a href="#software"><span data-en="Software" data-ru="Программы">Software</span></a>
       <a href="news.html" class="nav-news"><span data-en="News" data-ru="Новости">News</span></a>
       <a href="about.html"><span data-en="About" data-ru="Обо мне">About</span></a>
@@ -759,246 +733,83 @@
   </div>
 </nav>
 
-<!-- ── Hero ── -->
+<!-- ── Intro: для кого сайт, быстрый фильтр, LaunchPult ── -->
 <div class="wrap">
-  <div class="hero">
-    <div class="hero-badge"><span data-en="Free &amp; Open Source Software" data-ru="Бесплатные программы с открытым кодом">Free &amp; Open Source Software</span></div>
-    <h1><span data-en="Tools built for" data-ru="Инструменты для">Tools built for</span><br><strong><span data-en="real problems" data-ru="реальных задач">real problems</span></strong></h1>
-    <p class="hero-sub"><span data-en="A collection of free utilities I've built along the way. Download, use, share — no strings attached." data-ru="Набор бесплатных утилит, которые я написал по дороге. Скачивайте, пользуйтесь, делитесь — без условий.">A collection of free utilities I've built along the way. Download, use, share — no strings attached.</span></p>
-    <div class="hero-stats">
-      <div class="stat">
-        <span class="stat-num">57</span>
-        <span class="stat-label"><span data-en="Programs" data-ru="Программ">Programs</span></span>
-      </div>
-      <div class="stat">
-        <span class="stat-num">100%</span>
-        <span class="stat-label"><span data-en="Free" data-ru="Бесплатно">Free</span></span>
-      </div>
-      <div class="stat">
-        <span class="stat-num">0</span>
-        <span class="stat-label"><span data-en="Ads" data-ru="Рекламы">Ads</span></span>
-      </div>
-    </div>
-    
-    <details class="disclaimer">
-      <summary><span data-en="⚠ Important: please read before downloading" data-ru="⚠ Важно: прочтите перед скачиванием">⚠ Important: please read before downloading</span></summary>
-      
-      <div class="disclaimer-body" data-only="en"><p>Hi! I am not a professional programmer. I make all the programs on this site as an enthusiast, with a lot of help from AI (so-called "vibe coding"). I try to test my utilities and make them useful, but I cannot guarantee that they work flawlessly in every situation.</p><h4>What this means for you</h4><p>The programs are free and provided "as is", without any warranty, express or implied. The code may have bugs I did not notice. In some circumstances (your system's specifics, a conflict with other software, unusual settings) a program may work incorrectly, damage or delete files, or disrupt other applications or the system.</p><h4>So I ask you to</h4><ul><li>Back up important data before using my programs.</li><li>If you can, test a utility first on non-critical files or in a virtual machine.</li><li>Do not use my programs for work or critical tasks where a failure could have serious consequences.</li></ul><h4>Liability</h4><p>By downloading and running any program from this site, you confirm that you have read this notice and use the software at your own risk. The author is not liable for any direct or indirect damage, data loss, lost profit or other consequences of using or being unable to use the programs.</p><p>If you find a bug or something goes wrong, please write to me on Telegram <a href="https://t.me/eov_animation" target="_blank" rel="noopener">https://t.me/eov_animation</a> or at <a href="mailto:emelnikov1973@gmail.com">emelnikov1973@gmail.com</a>. It helps make the programs better. Thank you for understanding and for using my tools! :)</p></div>
-      
-      <div class="disclaimer-body" data-only="ru"><p>Привет! Я не профессиональный программист. Все программы на этом сайте я создаю как энтузиаст, с активной помощью нейросетей (так называемый «вайбкодинг»). Я стараюсь проверять свои утилиты и делать их полезными, но не могу гарантировать, что они работают безупречно в любых условиях.</p><h4>Что это значит для вас</h4><p>Программы распространяются бесплатно и «как есть» (as is), без каких-либо гарантий, явных или подразумеваемых. В коде могут быть ошибки, которые я не заметил. При определённых обстоятельствах (особенности вашей системы, конфликт с другим софтом, нестандартные настройки) программа может работать некорректно, повредить или удалить файлы, нарушить работу других приложений или системы.</p><h4>Поэтому я прошу вас</h4><ul><li>Делайте резервные копии важных данных перед использованием моих программ.</li><li>По возможности сначала протестируйте утилиту на некритичных файлах или в виртуальной машине.</li><li>Не используйте мои программы в рабочих или ответственных задачах, где сбой может привести к серьёзным последствиям.</li></ul><h4>Ответственность</h4><p>Скачивая и запуская любую программу с этого сайта, вы подтверждаете, что прочитали это предупреждение и используете софт на свой страх и риск. Автор не несёт ответственности за любой прямой или косвенный ущерб, потерю данных, упущенную выгоду или иные последствия, связанные с использованием или невозможностью использования программ.</p><p>Если вы нашли ошибку или что-то пошло не так, пожалуйста, напишите мне в Telegram <a href="https://t.me/eov_animation" target="_blank" rel="noopener">https://t.me/eov_animation</a> или на <a href="mailto:emelnikov1973@gmail.com">emelnikov1973@gmail.com</a>. Это поможет сделать программы лучше. Спасибо за понимание и за то, что пользуетесь моими тулзами! 🙂</p></div>
-      
-    </details>
-    
-  </div>
-</div>
-
-
-<!-- ── Update News ── -->
-<div class="wrap">
-  <div class="section update-news" id="updates">
-    <div class="section-header">
-      <h2><span data-en="// Update news" data-ru="// Обновления">// Update news</span></h2>
-      <div class="section-line"></div>
-    </div>
-    <div class="updates-list">
-      
-      
-      
-      
-      <a class="update-row" href="MayaMerge-versions.html">
-        <span class="update-date">2026-12-31</span>
-        <span class="update-icon">⚙️</span>
-        <span class="update-main">
-          <span class="update-title"><span data-en="MayaMerge" data-ru="MayaMerge">MayaMerge</span><span class="ver">v1.1.2</span></span>
-          <span class="update-desc"><span data-en="No more copying folders by hand: MayaMerge has an installer. The way objects are merged did not change. One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself." data-ru="Копировать папки руками больше не нужно: у MayaMerge появился установщик. Сам перенос объектов не изменился. Теперь одна установка на все версии Maya. Перетащите файл из архива в Maya и нажмите Install: программа встанет сразу для Maya 2019–2026, кнопка появится на общей полке eov_shelf, в других версиях — при следующем запуске. Обновление и удаление — в том же окне; старая копия в папке scripts уберётся сама, настройки останутся. LaunchPult теперь сам ставит, обновляет и удаляет её в Maya.">No more copying folders by hand: MayaMerge has an installer. The way objects are merged did not change. One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself.</span></span>
-        </span>
-        <svg class="update-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
-      </a>
-      
-      
-      
-      
-      <a class="update-row" href="animation_loader_limited-versions.html">
-        <span class="update-date">2026-12-31</span>
-        <span class="update-icon">🎞️</span>
-        <span class="update-main">
-          <span class="update-title"><span data-en="Animation Loader Limited" data-ru="Animation Loader Limited">Animation Loader Limited</span><span class="ver">v1.0.1</span></span>
-          <span class="update-desc"><span data-en="No more copying folders by hand: the tool has an installer and a shelf button with an icon. Loading and saving animations did not change. One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself." data-ru="Копировать папки руками больше не нужно: появились установщик и кнопка с иконкой на полке. Загрузка и сохранение анимаций не изменились. Теперь одна установка на все версии Maya. Перетащите файл из архива в Maya и нажмите Install: программа встанет сразу для Maya 2019–2026, кнопка появится на общей полке eov_shelf, в других версиях — при следующем запуске. Обновление и удаление — в том же окне; старая копия в папке scripts уберётся сама, настройки останутся. LaunchPult теперь сам ставит, обновляет и удаляет её в Maya.">No more copying folders by hand: the tool has an installer and a shelf button with an icon. Loading and saving animations did not change. One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself.</span></span>
-        </span>
-        <svg class="update-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
-      </a>
-      
-      
-      
-      
-      <a class="update-row" href="Wavebar_Phonogramm-versions.html">
-        <span class="update-date">2026-12-31</span>
-        <span class="update-icon">🎙️</span>
-        <span class="update-main">
-          <span class="update-title"><span data-en="Wavebar-Phonogramm" data-ru="Wavebar-Phonogramm">Wavebar-Phonogramm</span><span class="ver">v1.8.2</span></span>
-          <span class="update-desc"><span data-en="One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself." data-ru="Теперь одна установка на все версии Maya. Перетащите файл из архива в Maya и нажмите Install: программа встанет сразу для Maya 2019–2026, кнопка появится на общей полке eov_shelf, в других версиях — при следующем запуске. Обновление и удаление — в том же окне; старая копия в папке scripts уберётся сама, настройки останутся. LaunchPult теперь сам ставит, обновляет и удаляет её в Maya.">One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself.</span></span>
-        </span>
-        <svg class="update-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
-      </a>
-      
-      
-      
-      
-      <a class="update-row" href="EOV_Selection_Display-versions.html">
-        <span class="update-date">2026-12-31</span>
-        <span class="update-icon">📋</span>
-        <span class="update-main">
-          <span class="update-title"><span data-en="EOV Selection Display" data-ru="EOV Selection Display">EOV Selection Display</span><span class="ver">v0.1.1</span></span>
-          <span class="update-desc"><span data-en="The window follows Maya's interface scale. One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself." data-ru="Окно подстраивается под масштаб интерфейса Maya. Теперь одна установка на все версии Maya. Перетащите файл из архива в Maya и нажмите Install: программа встанет сразу для Maya 2019–2026, кнопка появится на общей полке eov_shelf, в других версиях — при следующем запуске. Обновление и удаление — в том же окне; старая копия в папке scripts уберётся сама, настройки останутся. LaunchPult теперь сам ставит, обновляет и удаляет её в Maya.">The window follows Maya's interface scale. One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself.</span></span>
-        </span>
-        <svg class="update-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
-      </a>
-      
-    </div>
-  </div>
-</div>
-
-
-
-<!-- ── All news button ── -->
-<div class="wrap">
-  <div class="all-news-cta">
-    <a href="news.html" class="btn-all-news">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h13a1 1 0 0 1 1 1v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2V4z"/><path d="M8 8h6M8 12h6M8 16h4"/></svg>
-      <span data-en="ALL NEWS" data-ru="ВСЕ НОВОСТИ">ALL NEWS</span>
-      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
+  <div class="intro">
+    <h1><span data-en="Free software for animators, team leads and your home PC" data-ru="Бесплатные программы для аниматоров, руководителей команд и домашнего ПК">Free software for animators, team leads and your home PC</span></h1>
+    <a class="author" href="about.html">
+      <img src="assets/about-photo.jpg" alt="">
+      <span><b><span data-en="Eugene Melnikov" data-ru="Евгений Мельников">Eugene Melnikov</span></b><span data-en="Character animator, in game dev since 2006. I lead a team of animators and build these programs together with AI." data-ru="Персонажный аниматор, в геймдеве с 2006 года. Веду команду аниматоров и делаю программы вместе с нейросетью.">Character animator, in game dev since 2006. I lead a team of animators and build these programs together with AI.</span></span>
     </a>
   </div>
-</div>
 
-
-
-<!-- ── New Release ── -->
-<div class="wrap">
-  <div class="section new-release" id="new-release">
-    <div class="section-header">
-      <h2><span data-en="// New release" data-ru="// Новый релиз">// New release</span></h2>
-      <div class="section-line"></div>
+  
+  <div class="quick" id="quick">
+    <div class="quick-head">
+      <h2><span data-en="Quick filter: what are you looking for?" data-ru="Быстрый фильтр: что вам нужно?">Quick filter: what are you looking for?</span></h2>
+      <button type="button" class="btn-all" data-show-all><span data-en="Show all programs" data-ru="Показать все программы">Show all programs</span> (56)</button>
     </div>
-    <div class="release-card">
-      <div class="release-screenshot">
-        <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/LaunchPult/LaunchPult_poster.jpg" alt="LaunchPult interface" data-only="en">
-        
-        <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/LaunchPult/LaunchPult_poster_ru.jpg" alt="LaunchPult interface" data-only="ru">
-        
-      </div>
-      <div class="release-info">
-        <span class="release-badge"><span data-en="Just released" data-ru="Только что вышло">Just released</span></span>
-        <div class="release-title"><strong>LaunchPult</strong></div>
-        <p class="release-desc"><span data-en="Installs and updates EOV programs and Maya plugins with one button, no trips to the website. Brings the old version back if you don't like the new one. Your own programs, launch groups, disk activity and startup are there too." data-ru="Ставит и обновляет программы EOV и плагины Maya одной кнопкой, без захода на сайт. Возвращает прежнюю версию, если новая не понравилась. Рядом — ваши программы, группы запуска, дисковая активность и автозагрузка.">Installs and updates EOV programs and Maya plugins with one button, no trips to the website. Brings the old version back if you don't like the new one. Your own programs, launch groups, disk activity and startup are there too.</span></p>
-        <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <span class="tag badge-platform" style="font-family:var(--mono);font-size:10px;color:var(--muted);background:var(--bg3);border:1px solid var(--border);border-radius:4px;padding:3px 8px;letter-spacing:.05em;">v0.2.2</span>
-          <span class="tag" style="font-family:var(--mono);font-size:10px;color:var(--muted);background:var(--bg3);border:1px solid var(--border);border-radius:4px;padding:3px 8px;letter-spacing:.05em;">Windows</span>
-        </div>
-        <div class="release-actions">
-          <a class="btn-primary" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/LaunchPult/LaunchPult-0.2.2.zip" download style="font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em;padding:9px 18px;border-radius:8px;text-decoration:none;display:inline-flex;align-items:center;gap:7px;background:linear-gradient(135deg,rgba(0,229,255,.12),rgba(124,58,237,.12));border:1px solid rgba(0,229,255,.3);color:var(--accent);transition:all .2s;">
-            <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg>
-            <span data-en="DOWNLOAD" data-ru="СКАЧАТЬ">DOWNLOAD</span>
-          </a>
-          
-          
-          <a class="btn-details" href="LaunchPult-versions.html">
-            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6 2l4 4-4 4"/></svg>
-            <span data-en="VIEW DETAILS" data-ru="ПОДРОБНЕЕ">VIEW DETAILS</span>
-          </a>
-          
-        </div>
-      </div>
+    <div class="doors">
+      
+      <button type="button" class="door" data-filter="anim" aria-pressed="false">
+        <span class="door-title"><span data-en="For animators" data-ru="Аниматорам">For animators</span><b>31</b></span>
+        <span class="door-text"><span data-en="Rigging, curves, timing, cameras and animation libraries in Maya, a player for references" data-ru="Риг, кривые, тайминг, камеры и библиотеки анимаций в Maya, плеер для референсов">Rigging, curves, timing, cameras and animation libraries in Maya, a player for references</span></span>
+        <span class="door-apps">Frames Commander, eov animation tools, EOV Rig Helper</span>
+      </button>
+      
+      <button type="button" class="door" data-filter="prod" aria-pressed="false">
+        <span class="door-title"><span data-en="For leads and producers" data-ru="Лидам и продюсерам">For leads and producers</span><b>7</b></span>
+        <span class="door-text"><span data-en="Plans, tasks, worklogs and reviews: Jira, Perforce and Telegram in one place" data-ru="Планы, задачи, ворклоги и ревью: Jira, Perforce, Telegram в одном месте">Plans, tasks, worklogs and reviews: Jira, Perforce and Telegram in one place</span></span>
+        <span class="door-apps">RoadMapper, EOV Board, High Level Tracker 2</span>
+      </button>
+      
+      <button type="button" class="door" data-filter="muggle" aria-pressed="false">
+        <span class="door-title"><span data-en="For home and PC" data-ru="Для дома и ПК">For home and PC</span><b>22</b></span>
+        <span class="door-text"><span data-en="Video editing, photos and tidy files, notes, Windows sound and network" data-ru="Монтаж видео, фото и порядок в файлах, заметки, звук и сеть Windows">Video editing, photos and tidy files, notes, Windows sound and network</span></span>
+        <span class="door-apps">EOV Video Editor, PictCommander, EOV Media Sort</span>
+      </button>
+      
+    </div>
+    <div class="os-row">
+      
+      <button type="button" class="os-btn" data-filter="windows" aria-pressed="false"><span data-en="Programs for Windows" data-ru="Программы для Windows">Programs for Windows</span><b>55</b></button>
+      
+      <button type="button" class="os-btn" data-filter="macos" aria-pressed="false"><span data-en="Programs for macOS" data-ru="Программы для macOS">Programs for macOS</span><b>5</b></button>
+      
     </div>
   </div>
-</div>
 
-
-
-<!-- ── Most downloaded ── -->
-<div class="wrap">
-  <div class="section popular" id="popular">
-    <div class="section-header">
-      <h2><span data-en="// Most downloaded" data-ru="// Чаще всего скачивают">// Most downloaded</span></h2>
-      <div class="section-line"></div>
+  
+  <div class="hub" id="launchpult">
+    <div class="hub-info">
+      <h2><span data-en="Download one app, install the rest from it" data-ru="Скачайте одну программу, остальные поставьте из неё">Download one app, install the rest from it</span></h2>
+      <p><span data-en="LaunchPult is the Windows installer for the software on this site. Inside is a catalog of more than 40 programs and Maya plugins. It installs them and updates them with one button." data-ru="LaunchPult - установщик программ с этого сайта для Windows. Внутри каталог: больше 40 программ и плагинов Maya. Он их ставит и обновляет одной кнопкой.">LaunchPult is the Windows installer for the software on this site. Inside is a catalog of more than 40 programs and Maya plugins. It installs them and updates them with one button.</span></p>
+      <div class="hub-actions">
+        <a class="hub-download" href="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/LaunchPult/LaunchPult-0.2.2.zip" download><span data-en="DOWNLOAD LAUNCHPULT" data-ru="СКАЧАТЬ LAUNCHPULT">DOWNLOAD LAUNCHPULT</span></a>
+        <a class="hub-more" href="LaunchPult-versions.html"><span data-en="More about it" data-ru="Подробнее">More about it</span></a>
+        <span class="hub-ver">v0.2.2 &nbsp;&bull;&nbsp; 33 Mb &nbsp;&bull;&nbsp; Windows 10/11</span>
+      </div>
     </div>
-    <p class="pop-hint"><span data-en="What other visitors pick most often" data-ru="Что другие посетители берут чаще всего">What other visitors pick most often</span></p>
-    <div class="pop-row">
-
-      <a class="pop-item" href="frames_commander-versions.html">
-        <span class="pop-rank">#1</span>
-        <div class="pop-thumb">
-          
-          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/fcmd/fc_poster_v124_mac.jpg" alt="Frames Commander" loading="lazy" data-only="en">
-          
-          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/fcmd/fc_poster_v124_mac.jpg" alt="Frames Commander" loading="lazy" data-only="ru">
-          
-          
-        </div>
-        <div class="pop-title">Frames Commander</div>
-        <div class="pop-plat">Windows / macOS / Maya 2019+</div>
-      </a>
-
-      <a class="pop-item" href="EOV_Animation_Tools-versions.html">
-        <span class="pop-rank">#2</span>
-        <div class="pop-thumb">
-          
-          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools_poster.jpg" alt="eov animation tools" loading="lazy" data-only="en">
-          
-          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools_poster_ru.jpg" alt="eov animation tools" loading="lazy" data-only="ru">
-          
-          
-        </div>
-        <div class="pop-title">eov animation tools</div>
-        <div class="pop-plat">Windows / Maya 2019+</div>
-      </a>
-
-      <a class="pop-item" href="EOV_Rig_Helper-versions.html">
-        <span class="pop-rank">#3</span>
-        <div class="pop-thumb">
-          
-          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Rig_Helper/EOV_Rig_Helper_poster.jpg" alt="EOV Rig Helper" loading="lazy" data-only="en">
-          
-          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Rig_Helper/EOV_Rig_Helper_poster_ru.jpg" alt="EOV Rig Helper" loading="lazy" data-only="ru">
-          
-          
-        </div>
-        <div class="pop-title">EOV Rig Helper</div>
-        <div class="pop-plat">Windows / Maya 2019+</div>
-      </a>
-
-      <a class="pop-item" href="EOVBoard-versions.html">
-        <span class="pop-rank">#4</span>
-        <div class="pop-thumb">
-          
-          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVBoard/EOVBoard_poster.jpg" alt="EOV Board" loading="lazy" data-only="en">
-          
-          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVBoard/EOVBoard_poster_ru.jpg" alt="EOV Board" loading="lazy" data-only="ru">
-          
-          
-        </div>
-        <div class="pop-title">EOV Board</div>
-        <div class="pop-plat">Windows</div>
-      </a>
-
-      <a class="pop-item" href="PictCommander-versions.html">
-        <span class="pop-rank">#5</span>
-        <div class="pop-thumb">
-          
-          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/PictCommander/PictCommander_poster.jpg" alt="PictCommander" loading="lazy" data-only="en">
-          
-          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/PictCommander/PictCommander_poster_ru.jpg" alt="PictCommander" loading="lazy" data-only="ru">
-          
-          
-        </div>
-        <div class="pop-title">PictCommander</div>
-        <div class="pop-plat">Windows / macOS</div>
-      </a>
-
-    </div>
+    
+    <a class="hub-shot" href="LaunchPult-versions.html">
+      <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/LaunchPult/LaunchPult_poster.jpg" alt="LaunchPult" data-only="en">
+      <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/LaunchPult/LaunchPult_poster_ru.jpg" alt="LaunchPult" data-only="ru">
+    </a>
+    
   </div>
-</div>
+  
 
+  
+  <details class="disclaimer">
+    <summary><span data-en="Programs are free and provided “as is”. Please read before downloading" data-ru="Программы бесплатны и даются «как есть». Прочтите перед скачиванием">Programs are free and provided “as is”. Please read before downloading</span></summary>
+    
+    <div class="disclaimer-body" data-only="en"><p>Hi! I am not a professional programmer. I make all the programs on this site as an enthusiast, with a lot of help from AI (so-called "vibe coding"). I try to test my utilities and make them useful, but I cannot guarantee that they work flawlessly in every situation.</p><h4>What this means for you</h4><p>The programs are free and provided "as is", without any warranty, express or implied. The code may have bugs I did not notice. In some circumstances (your system's specifics, a conflict with other software, unusual settings) a program may work incorrectly, damage or delete files, or disrupt other applications or the system.</p><h4>So I ask you to</h4><ul><li>Back up important data before using my programs.</li><li>If you can, test a utility first on non-critical files or in a virtual machine.</li><li>Do not use my programs for work or critical tasks where a failure could have serious consequences.</li></ul><h4>Liability</h4><p>By downloading and running any program from this site, you confirm that you have read this notice and use the software at your own risk. The author is not liable for any direct or indirect damage, data loss, lost profit or other consequences of using or being unable to use the programs.</p><p>If you find a bug or something goes wrong, please write to me on Telegram <a href="https://t.me/eov_animation" target="_blank" rel="noopener">https://t.me/eov_animation</a> or at <a href="mailto:emelnikov1973@gmail.com">emelnikov1973@gmail.com</a>. It helps make the programs better. Thank you for understanding and for using my tools! :)</p></div>
+    
+    <div class="disclaimer-body" data-only="ru"><p>Привет! Я не профессиональный программист. Все программы на этом сайте я создаю как энтузиаст, с активной помощью нейросетей (так называемый «вайбкодинг»). Я стараюсь проверять свои утилиты и делать их полезными, но не могу гарантировать, что они работают безупречно в любых условиях.</p><h4>Что это значит для вас</h4><p>Программы распространяются бесплатно и «как есть» (as is), без каких-либо гарантий, явных или подразумеваемых. В коде могут быть ошибки, которые я не заметил. При определённых обстоятельствах (особенности вашей системы, конфликт с другим софтом, нестандартные настройки) программа может работать некорректно, повредить или удалить файлы, нарушить работу других приложений или системы.</p><h4>Поэтому я прошу вас</h4><ul><li>Делайте резервные копии важных данных перед использованием моих программ.</li><li>По возможности сначала протестируйте утилиту на некритичных файлах или в виртуальной машине.</li><li>Не используйте мои программы в рабочих или ответственных задачах, где сбой может привести к серьёзным последствиям.</li></ul><h4>Ответственность</h4><p>Скачивая и запуская любую программу с этого сайта, вы подтверждаете, что прочитали это предупреждение и используете софт на свой страх и риск. Автор не несёт ответственности за любой прямой или косвенный ущерб, потерю данных, упущенную выгоду или иные последствия, связанные с использованием или невозможностью использования программ.</p><p>Если вы нашли ошибку или что-то пошло не так, пожалуйста, напишите мне в Telegram <a href="https://t.me/eov_animation" target="_blank" rel="noopener">https://t.me/eov_animation</a> или на <a href="mailto:emelnikov1973@gmail.com">emelnikov1973@gmail.com</a>. Это поможет сделать программы лучше. Спасибо за понимание и за то, что пользуетесь моими тулзами! 🙂</p></div>
+    
+  </details>
+  
+</div>
 
 <!-- ── Software ── -->
 <div class="wrap">
@@ -1021,43 +832,13 @@
         <button class="filter-btn" data-filter="windows"><span data-en="WINDOWS" data-ru="WINDOWS">WINDOWS</span></button>
         <button class="filter-btn" data-filter="macos"><span data-en="macOS" data-ru="macOS">macOS</span></button>
         <button class="filter-btn" data-filter="maya"><span data-en="MAYA SCRIPTS" data-ru="СКРИПТЫ MAYA">MAYA SCRIPTS</span></button>
-        <span class="filter-sep" aria-hidden="true"></span>
-        <button class="filter-btn aud" data-filter="anim"><span data-en="FOR ANIMATORS" data-ru="АНИМАТОРАМ">FOR ANIMATORS</span></button>
-        <button class="filter-btn aud" data-filter="prod"><span data-en="FOR PRODUCERS" data-ru="ПРОДЮСЕРАМ">FOR PRODUCERS</span></button>
-        <button class="filter-btn aud" data-filter="muggle"><span data-en="FOR MUGGLES" data-ru="МАГГЛАМ">FOR MUGGLES</span></button>
-        <span class="catalog-count" id="catalog-count" role="status" hidden><span data-en="Found:" data-ru="Найдено:">Found:</span> <span id="catalog-count-n"></span></span>
+      </div>
+      <div class="shown" id="shown" hidden>
+        <span><span data-en="Showing:" data-ru="Показано:">Showing:</span> <b id="shown-name"></b></span>
+        <button type="button" class="btn-all" data-show-all><span data-en="Show all programs" data-ru="Показать все программы">Show all programs</span> (56)</button>
       </div>
       <div class="grid">
 
-
-      
-      
-      <a class="card" data-cat="windows anim muggle" href="LaunchPult-versions.html">
-        <div class="card-preview">
-          
-          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/LaunchPult/LaunchPult_poster.jpg" alt="LaunchPult" loading="lazy" data-only="en">
-          
-          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/LaunchPult/LaunchPult_poster_ru.jpg" alt="LaunchPult" loading="lazy" data-only="ru">
-          
-          
-          
-          
-          <span class="card-badge update"><span data-en="Updated" data-ru="Обновлено">Updated</span></span>
-        </div>
-        <div class="card-title">LaunchPult</div>
-        <div class="card-desc"><span data-en="Installs and updates EOV programs and Maya plugins with one button, no trips to the website. Brings the old version back if you don't like the new one. Your own programs, launch groups, disk activity and startup are there too." data-ru="Ставит и обновляет программы EOV и плагины Maya одной кнопкой, без захода на сайт. Возвращает прежнюю версию, если новая не понравилась. Рядом — ваши программы, группы запуска, дисковая активность и автозагрузка.">Installs and updates EOV programs and Maya plugins with one button, no trips to the website. Brings the old version back if you don't like the new one. Your own programs, launch groups, disk activity and startup are there too.</span></div>
-        <div class="card-meta">
-          <span class="tag tag-accent">v0.2.2</span>
-          
-          <span class="tag">Windows</span>
-          
-          <span class="card-meta-right">33 Mb &nbsp;&bull;&nbsp; 2026-12-31</span>
-        </div>
-        <span class="card-more">
-          <span data-en="MORE" data-ru="ДАЛЕЕ">MORE</span>
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
-        </span>
-      </a>
 
       
       
@@ -2784,6 +2565,161 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
   </div>
 </div>
 
+
+<!-- ── Most downloaded ── -->
+<div class="wrap">
+  <div class="section popular" id="popular">
+    <div class="section-header">
+      <h2><span data-en="// Most downloaded" data-ru="// Чаще всего скачивают">// Most downloaded</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="pop-row">
+
+      <a class="pop-item" href="frames_commander-versions.html">
+        <span class="pop-rank">#1</span>
+        <div class="pop-thumb">
+          
+          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/fcmd/fc_poster_v124_mac.jpg" alt="Frames Commander" loading="lazy" data-only="en">
+          
+          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/fcmd/fc_poster_v124_mac.jpg" alt="Frames Commander" loading="lazy" data-only="ru">
+          
+          
+        </div>
+        <div class="pop-title">Frames Commander</div>
+        <div class="pop-plat">Windows / macOS / Maya 2019+</div>
+      </a>
+
+      <a class="pop-item" href="EOV_Animation_Tools-versions.html">
+        <span class="pop-rank">#2</span>
+        <div class="pop-thumb">
+          
+          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools_poster.jpg" alt="eov animation tools" loading="lazy" data-only="en">
+          
+          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Animation_Tools/EOV_Animation_Tools_poster_ru.jpg" alt="eov animation tools" loading="lazy" data-only="ru">
+          
+          
+        </div>
+        <div class="pop-title">eov animation tools</div>
+        <div class="pop-plat">Windows / Maya 2019+</div>
+      </a>
+
+      <a class="pop-item" href="EOV_Rig_Helper-versions.html">
+        <span class="pop-rank">#3</span>
+        <div class="pop-thumb">
+          
+          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Rig_Helper/EOV_Rig_Helper_poster.jpg" alt="EOV Rig Helper" loading="lazy" data-only="en">
+          
+          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOV_Rig_Helper/EOV_Rig_Helper_poster_ru.jpg" alt="EOV Rig Helper" loading="lazy" data-only="ru">
+          
+          
+        </div>
+        <div class="pop-title">EOV Rig Helper</div>
+        <div class="pop-plat">Windows / Maya 2019+</div>
+      </a>
+
+      <a class="pop-item" href="EOVBoard-versions.html">
+        <span class="pop-rank">#4</span>
+        <div class="pop-thumb">
+          
+          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVBoard/EOVBoard_poster.jpg" alt="EOV Board" loading="lazy" data-only="en">
+          
+          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/EOVBoard/EOVBoard_poster_ru.jpg" alt="EOV Board" loading="lazy" data-only="ru">
+          
+          
+        </div>
+        <div class="pop-title">EOV Board</div>
+        <div class="pop-plat">Windows</div>
+      </a>
+
+      <a class="pop-item" href="PictCommander-versions.html">
+        <span class="pop-rank">#5</span>
+        <div class="pop-thumb">
+          
+          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/PictCommander/PictCommander_poster.jpg" alt="PictCommander" loading="lazy" data-only="en">
+          
+          <img src="https://github.com/eu-melnikov/eu-melnikov.github.io/releases/download/PictCommander/PictCommander_poster_ru.jpg" alt="PictCommander" loading="lazy" data-only="ru">
+          
+          
+        </div>
+        <div class="pop-title">PictCommander</div>
+        <div class="pop-plat">Windows / macOS</div>
+      </a>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<!-- ── Update News ── -->
+<div class="wrap">
+  <div class="section update-news" id="updates">
+    <div class="section-header">
+      <h2><span data-en="// Update news" data-ru="// Обновления">// Update news</span></h2>
+      <div class="section-line"></div>
+      <a class="link-all" href="news.html"><span data-en="All news" data-ru="Все новости">All news</span> →</a>
+    </div>
+    <div class="updates-list">
+      
+      
+      
+      
+      <a class="update-row" href="MayaMerge-versions.html">
+        <span class="update-date">2026-12-31</span>
+        <span class="update-icon">⚙️</span>
+        <span class="update-main">
+          <span class="update-title"><span data-en="MayaMerge" data-ru="MayaMerge">MayaMerge</span><span class="ver">v1.1.2</span></span>
+          <span class="update-desc"><span data-en="No more copying folders by hand: MayaMerge has an installer. The way objects are merged did not change. One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself." data-ru="Копировать папки руками больше не нужно: у MayaMerge появился установщик. Сам перенос объектов не изменился. Теперь одна установка на все версии Maya. Перетащите файл из архива в Maya и нажмите Install: программа встанет сразу для Maya 2019–2026, кнопка появится на общей полке eov_shelf, в других версиях — при следующем запуске. Обновление и удаление — в том же окне; старая копия в папке scripts уберётся сама, настройки останутся. LaunchPult теперь сам ставит, обновляет и удаляет её в Maya.">No more copying folders by hand: MayaMerge has an installer. The way objects are merged did not change. One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself.</span></span>
+        </span>
+        <svg class="update-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
+      </a>
+      
+      
+      
+      
+      <a class="update-row" href="animation_loader_limited-versions.html">
+        <span class="update-date">2026-12-31</span>
+        <span class="update-icon">🎞️</span>
+        <span class="update-main">
+          <span class="update-title"><span data-en="Animation Loader Limited" data-ru="Animation Loader Limited">Animation Loader Limited</span><span class="ver">v1.0.1</span></span>
+          <span class="update-desc"><span data-en="No more copying folders by hand: the tool has an installer and a shelf button with an icon. Loading and saving animations did not change. One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself." data-ru="Копировать папки руками больше не нужно: появились установщик и кнопка с иконкой на полке. Загрузка и сохранение анимаций не изменились. Теперь одна установка на все версии Maya. Перетащите файл из архива в Maya и нажмите Install: программа встанет сразу для Maya 2019–2026, кнопка появится на общей полке eov_shelf, в других версиях — при следующем запуске. Обновление и удаление — в том же окне; старая копия в папке scripts уберётся сама, настройки останутся. LaunchPult теперь сам ставит, обновляет и удаляет её в Maya.">No more copying folders by hand: the tool has an installer and a shelf button with an icon. Loading and saving animations did not change. One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself.</span></span>
+        </span>
+        <svg class="update-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
+      </a>
+      
+      
+      
+      
+      <a class="update-row" href="Wavebar_Phonogramm-versions.html">
+        <span class="update-date">2026-12-31</span>
+        <span class="update-icon">🎙️</span>
+        <span class="update-main">
+          <span class="update-title"><span data-en="Wavebar-Phonogramm" data-ru="Wavebar-Phonogramm">Wavebar-Phonogramm</span><span class="ver">v1.8.2</span></span>
+          <span class="update-desc"><span data-en="One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself." data-ru="Теперь одна установка на все версии Maya. Перетащите файл из архива в Maya и нажмите Install: программа встанет сразу для Maya 2019–2026, кнопка появится на общей полке eov_shelf, в других версиях — при следующем запуске. Обновление и удаление — в том же окне; старая копия в папке scripts уберётся сама, настройки останутся. LaunchPult теперь сам ставит, обновляет и удаляет её в Maya.">One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself.</span></span>
+        </span>
+        <svg class="update-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
+      </a>
+      
+      
+      
+      
+      <a class="update-row" href="EOV_Selection_Display-versions.html">
+        <span class="update-date">2026-12-31</span>
+        <span class="update-icon">📋</span>
+        <span class="update-main">
+          <span class="update-title"><span data-en="EOV Selection Display" data-ru="EOV Selection Display">EOV Selection Display</span><span class="ver">v0.1.1</span></span>
+          <span class="update-desc"><span data-en="The window follows Maya's interface scale. One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself." data-ru="Окно подстраивается под масштаб интерфейса Maya. Теперь одна установка на все версии Maya. Перетащите файл из архива в Maya и нажмите Install: программа встанет сразу для Maya 2019–2026, кнопка появится на общей полке eov_shelf, в других версиях — при следующем запуске. Обновление и удаление — в том же окне; старая копия в папке scripts уберётся сама, настройки останутся. LaunchPult теперь сам ставит, обновляет и удаляет её в Maya.">The window follows Maya's interface scale. One install for every Maya version now. Drag the file from the archive into Maya and press Install: the tool goes in once for Maya 2019-2026, and its button appears on the shared shelf eov_shelf, in the other versions at their next start. Update and Uninstall are in the same window; an old copy in a scripts folder is removed by itself, your settings stay. LaunchPult can now install, update and remove it in Maya by itself.</span></span>
+        </span>
+        <svg class="update-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
+      </a>
+      
+    </div>
+  </div>
+</div>
+
+
 <!-- ── About: короткая карточка, вся история — на about.html ── -->
 <div class="wrap">
   <div class="section" id="about">
@@ -2848,11 +2784,13 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
   var PER_PAGE = 24;
   var section = document.getElementById('software');
   var input = document.getElementById('catalog-search');
-  var count = document.getElementById('catalog-count');
-  var countN = document.getElementById('catalog-count-n');
   var empty = document.getElementById('catalog-empty');
   var pager = document.getElementById('catalog-pager');
-  var buttons = [].slice.call(section.querySelectorAll('.filter-btn'));
+  /* Фильтры: кнопки платформ у каталога, три направления и две системы под заголовком. */
+  var buttons = [].slice.call(document.querySelectorAll('button[data-filter]'));
+  var quick = document.getElementById('quick');
+  var shownBar = document.getElementById('shown');
+  var shownName = document.getElementById('shown-name');
 
   function norm(text) { return (text || '').toLowerCase().replace(/ё/g, 'е'); }
 
@@ -2943,10 +2881,17 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
     shown.forEach(function (card) { card.el.classList.remove('hidden'); });
 
     buttons.forEach(function (b) {
-      b.classList.toggle('active', b.getAttribute('data-filter') === state.cat);
+      var on = b.getAttribute('data-filter') === state.cat;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on);
     });
-    countN.textContent = found.length;
-    count.hidden = !words.length && state.cat === 'all';
+    /* Включён фильтр - сказать, какой, и держать рядом кнопку возврата. */
+    var current = buttons.filter(function (b) { return b.getAttribute('data-filter') === state.cat; })[0];
+    var label = current && (current.querySelector('.door-title span') || current.querySelector('span'));
+    shownBar.hidden = state.cat === 'all' && !words.length;
+    shownName.textContent = [state.cat === 'all' || !label ? '' : label.textContent,
+                             state.q ? '«' + state.q + '»' : ''].filter(Boolean).join(', ') + ' (' + found.length + ')';
+    quick.classList.toggle('filtered', !shownBar.hidden);
     empty.hidden = found.length > 0;
     renderPager(pageCount);
     writeUrl();
@@ -2962,6 +2907,17 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
       state.cat = b.getAttribute('data-filter');
       state.page = 1;
       render();
+      /* Кнопка под заголовком: плитки могут быть за краем экрана - показать их. */
+      if (quick.contains(b)) section.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+  [].forEach.call(document.querySelectorAll('[data-show-all]'), function (b) {
+    b.addEventListener('click', function () {
+      state.cat = 'all';
+      state.q = input.value = '';
+      state.page = 1;
+      render();
+      if (quick.contains(b)) section.scrollIntoView({ behavior: 'smooth' });
     });
   });
   /* Подпись строки и кнопок страниц не проходит через data-en/data-ru:
@@ -2970,7 +2926,7 @@ Free, MIT, shipped as source. Nothing but Maya required.</span></div>
     var label = input.getAttribute('data-label-' + event.detail);
     input.placeholder = label;
     input.setAttribute('aria-label', label);
-    renderPager(pageCount);
+    render();
   });
 
   input.value = state.q;
